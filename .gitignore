@@ -6,16 +6,33 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Environment & Local Scratch
+# Environment, Secrets & Local Scratch
 .env
 .env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*.json
+*service-account*.json
+.npmrc
+.pypirc
+.netrc
 *.log
 *.zip
 tmp/
 scratch/
 
+# Local raw PDFs / Office reference files (upload to Google Drive Antigravity-Context/quotecraft-hub/ instead)
+context-local/
+
 # Guardrails: Never commit private internal ops/sales/backend assets to public hub repo
 HANDOFF_*.md
 backend/
-docs/
+docs/private/
 previews/

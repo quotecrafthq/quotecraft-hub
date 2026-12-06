@@ -1,0 +1,27 @@
+# Context Index — `quotecraft-hub`
+
+Indeks referensi dokumen eksternal (PDF, dokumen Office, aset desain/brief besar) yang disimpan di Google Drive agar repository Git tetap ringan, bersih, dan aman untuk publik.
+
+## Google Drive Context Folder
+
+- **Folder Path:** `Antigravity-Context/quotecraft-hub/`
+- **Folder ID:** `1pcWrHKnT3PgupuXmP7diiIJcmufpnK1Y`
+- **Google Drive URL:** https://drive.google.com/drive/folders/1pcWrHKnT3PgupuXmP7diiIJcmufpnK1Y
+- **Root Folder:** `Antigravity-Context` (`1DZJIj2obqrY1d_6f4_5wd5SFMcEmbEAs`)
+- **Last Synced (UTC):** `2026-12-06T08:03:00Z`
+
+> [!NOTE]
+> Akses folder Drive bersifat private (hanya pemilik akun Drive; tidak dibuka publik). Saat berpindah akun Antigravity, bagikan folder `Antigravity-Context` hanya ke email akun Antigravity tujuan (role `writer`) apabila diminta secara eksplisit.
+
+## Indexed Reference Files (PDF / Office)
+
+| File Name | Type | Google Drive ID / URL | Local Text Summary (`docs/context/`) | Role / Notes |
+| --- | --- | --- | --- | --- |
+| *(Belum ada file diunggah)* | — | — | — | Siap menerima upload PDF/Office via `project-backup-handoff` |
+
+## Aturan Pengelolaan File Referensi
+
+1. **Jangan commit PDF/binary besar ke Git.** Letakkan salinan kerja sementara di `context-local/` (sudah di-ignore oleh `.gitignore`).
+2. **Unggah ke Google Drive** di folder `Antigravity-Context/quotecraft-hub/` menggunakan `gdrive mutate upload`.
+3. **Catat di tabel di atas** (nama file, tipe, ID/URL Drive, dan perannya).
+4. **Ekstrak ringkasan teks aman-publik** (aturan, skema, spesifikasi teknis) ke `docs/context/<nama-ringkas>.md` agar sesi AI berikutnya dapat langsung membacanya dari Git tanpa mengunduh ulang PDF besar.
