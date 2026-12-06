@@ -8,9 +8,9 @@
 | Field | Value |
 | --- | --- |
 | **Project Name** | `quotecraft-hub` (QuoteCraft Studio — Contact Hub & Live Interactive Demos) |
-| **Last Updated (UTC)** | `2026-12-06T08:03:00Z` |
+| **Last Updated (UTC)** | `2026-12-06T08:17:00Z` |
 | **Active Branch** | `main` |
-| **Latest Verified Base Commit** | `bbb0ec1` (`Launch QuoteCraft Studio Hub & Flagship Roofing/Remodeling Demo (#1)`) |
+| **Latest Verified Base Commit** | `478cffb` (`chore(handoff): update progress, context index, and backup`) |
 | **GitHub Remote** | `https://github.com/quotecrafthq/quotecraft-hub` (Public) |
 | **Google Drive Context Folder** | `Antigravity-Context/quotecraft-hub/` (`https://drive.google.com/drive/folders/1pcWrHKnT3PgupuXmP7diiIJcmufpnK1Y`) |
 
@@ -29,16 +29,19 @@ Repository `quotecraft-hub` berfungsi sebagai:
 
 ## 2. Status Terakhir & Fitur yang Sudah Selesai
 
-- **Contact Hub Utama (`index.html`, ~223 KB):**
+- **Contact Hub Utama (`index.html`, ~225 KB):**
   - Blok konfigurasi tunggal `STUDIO_CONFIG` (brand, founder, tautan 3 live demo, Cal.com `https://cal.com/quotecrafthq/15min`, email `quotecrafthq@gmail.com`, Fiverr, Instagram, GitHub, serta slot opsional `inquiryEndpointUrl` untuk Google Apps Script Web App `/exec`).
-  - Foto arsitektur WebP di-inline langsung (tanpa dependensi gambar eksternal).
+  - Foto arsitektur WebP di-inline langsung (tanpa dependensi gambar eksternal) dengan hint LCP `decoding="async"` & `fetchpriority="high"`.
   - Form Quick Project Brief mendukung mode zero-backend (`mailto:` + 1-click copy to clipboard) dan siap dihubungkan ke Google Apps Script endpoint.
-- **Live Demo #1 — Flagship (`demos/summit-ridge/index.html`, ~249 KB):**
-  - Halaman 4-Step Roofing & Remodeling ("Summit Ridge Roofing & Remodeling") dengan single-block rebranding `CLIENT_CONFIG`, kompresi foto `<canvas>` client-side, Demo Mode ribbon, dan JSON Inspector.
-- **Live Demo #2 — Technical Estimator (`demos/roof-calculator/index.html`, ~83 KB):**
-  - Kalkulator estimasi penggantian atap AS mandiri (pitch, squares, waste factor).
-- **Live Demo #3 — Conversion Page (`demos/roofing-landing/index.html`, ~67 KB):**
-  - Halaman konversi Kitchen & Storm-Damage ("Apex Shield Roofing & Remodeling") dengan `CLIENT_CONFIG` dan mode demo tiket lead terstruktur.
+- **Live Demo #1 — Flagship (`demos/summit-ridge/index.html`, ~256 KB):**
+  - Halaman 4-Step Roofing & Remodeling ("Summit Ridge Roofing & Remodeling") dengan single-block rebranding `CLIENT_CONFIG`, kompresi foto `<canvas>` client-side, Demo Mode ribbon (`Live Demo #1 · Interactive Preview`), static SSR/SEO fallback `<h1>` (tanpa empty H1 flash), dan JSON Inspector.
+- **Live Demo #2 — Technical Estimator (`demos/roof-calculator/index.html`, ~86 KB):**
+  - Kalkulator estimasi penggantian atap AS mandiri (pitch, squares, waste factor), ribbon & footer tersinkron sebagai `Live Demo #2`, turnaround diselaraskan ke `3–7 days`.
+- **Live Demo #3 — Conversion Page (`demos/roofing-landing/index.html`, ~69 KB):**
+  - Halaman konversi Kitchen & Storm-Damage ("Apex Shield Roofing & Remodeling") dengan `CLIENT_CONFIG`, ribbon & footer tersinkron sebagai `Live Demo #3`, turnaround diselaraskan ke `3–7 days`.
+- **Audit & Polish Lintas 4 Halaman (Terverifikasi Playwright Desktop `1440×900` & Mobile `390×844`):**
+  - SEO & Social lengkap di seluruh 4 halaman: `robots`, `og:site_name`, `twitter:card/title/description`, dan `JSON-LD` (`ProfessionalService` di Hub, `WebApplication` di 3 demo).
+  - Aksesibilitas & Mobile UX: skip-to-content link di seluruh 4 halaman, focus-visible ring pada kontrol interaktif, seluruh tombol/tab/step-pill memenuhi tinggi sentuh `>= 36–40px`, `0` horizontal overflow, `0` broken images, `0` runtime JS errors.
 - **Deployment & Security Hygiene:**
   - `_headers` (Cloudflare Pages security headers: `nosniff`, `SAMEORIGIN`, `Referrer-Policy`, `Permissions-Policy`, `Cache-Control`).
   - `robots.txt` (indexing publik aktif).

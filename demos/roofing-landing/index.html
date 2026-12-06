@@ -8,20 +8,64 @@
     name="description"
     content="Sub-second mobile-first US contractor conversion landing page with embedded instant scope estimator and client-side compressed project photo upload. Built by QuoteCraft Studio on $0/mo serverless architecture."
   />
-  <meta property="og:title" content="Kitchen & Storm-Damage Conversion Landing Page — QuoteCraft Studio Live Demo" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:site_name" content="QuoteCraft Studio" />
+  <meta property="og:title" content="Kitchen &amp; Storm-Damage Conversion Landing Page — QuoteCraft Studio Live Demo" />
   <meta
     property="og:description"
-    content="Preview a high-trust US roofing & remodeling conversion page with instant scope ballpark estimator, canvas photo compression, and $0/mo Google Apps Script lead routing."
+    content="Preview a high-trust US roofing &amp; remodeling conversion page with instant scope ballpark estimator, canvas photo compression, and $0/mo Google Apps Script lead routing."
   />
   <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kitchen &amp; Storm-Damage Conversion Landing Page — QuoteCraft Studio Live Demo" />
+  <meta
+    name="twitter:description"
+    content="Mobile-first US roofing &amp; kitchen remodeling conversion page with instant ballpark estimator and client-side photo compression."
+  />
   <meta name="theme-color" content="#F5F4EF" />
   <link
     rel="icon"
     type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23162A45'/%3E%3Cpath d='M32 13L15 22v12c0 11 7.2 19.6 17 22 9.8-2.4 17-11 17-22V22L32 13z' fill='none' stroke='%23E89C73' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M24 33l6 6 11-12' fill='none' stroke='%23FFFFFF' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
   />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Apex Shield Storm-Damage Roofing & Kitchen Remodeling Conversion Page",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "description": "High-conversion US contractor landing page with instant ballpark scope estimator and client-side compressed photo upload built by QuoteCraft Studio.",
+      "creator": {
+        "@type": "Organization",
+        "name": "QuoteCraft Studio"
+      }
+    }
+  </script>
 
   <style>
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -96px;
+      z-index: 200;
+      background: #162a45;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      transition: top 0.15s ease;
+    }
+
+    .skip-link:focus-visible {
+      top: 12px;
+      outline: 3px solid #e89c73;
+      outline-offset: 2px;
+    }
+
     :root {
       --bg-canvas: #f5f4ef;
       --bg-surface: #ffffff;
@@ -1216,11 +1260,12 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <!-- QuoteCraft Studio Demo Ribbon -->
   <div class="studio-ribbon" id="studio-ribbon">
     <div class="studio-ribbon-inner">
       <div class="ribbon-left">
-        <span class="ribbon-badge">Live Demo #2</span>
+        <span class="ribbon-badge">Live Demo #3</span>
         <span>Built by <strong>QuoteCraft Studio</strong> · 5-Min Customizable Contractor Template ($0/mo Stack)</span>
       </div>
       <div class="ribbon-actions">
@@ -1230,7 +1275,7 @@
     </div>
   </div>
 
-  <main class="page-shell">
+  <main class="page-shell" id="main-content">
     <!-- Contractor Header -->
     <header class="site-header">
       <div class="brand-lockup">
@@ -1447,7 +1492,7 @@
     <section class="studio-banner" id="studio-cta" aria-label="QuoteCraft Studio offer">
       <div>
         <p class="studio-banner-kicker">QuoteCraft Studio · Conversion Assets For US Contractors</p>
-        <h2 class="studio-banner-title">Launch this exact page for your roofing or remodeling company in 5–10 days.</h2>
+        <h2 class="studio-banner-title">Launch this exact page for your roofing or remodeling company in 3–7 days.</h2>
         <p class="studio-banner-sub">
           Rebranded with your logo, local reviews, pricing logic, compressed Drive photo uploads, and instant Google Sheets + Email alerts on $0/mo serverless hosting. 100% code ownership.
         </p>
@@ -1464,7 +1509,7 @@
     </section>
 
     <footer class="page-footer" id="footer-credit">
-      Interactive Demo #2 by Wahyu Pamungkas — Founder, QuoteCraft Studio · $0/mo Serverless Architecture
+      Interactive Demo #3 by Wahyu Pamungkas — Founder, QuoteCraft Studio · $0/mo Serverless Architecture
     </footer>
   </main>
 
@@ -1698,7 +1743,7 @@
       document.getElementById("banner-hub-btn").href = cfg.studio.hubUrl;
       document.getElementById("banner-book-btn").href = cfg.studio.bookingUrl;
       document.getElementById("footer-credit").textContent =
-        `Interactive Demo #2 by ${cfg.studio.founderSignature} · $0/mo Serverless Architecture · © ${new Date().getFullYear()}`;
+        `Interactive Demo #3 by ${cfg.studio.founderSignature} · $0/mo Serverless Architecture · © ${new Date().getFullYear()}`;
 
       if (!cfg.studio.showStudioRibbon) document.getElementById("studio-ribbon").style.display = "none";
       if (!cfg.studio.showStudioBanner) document.getElementById("studio-cta").style.display = "none";

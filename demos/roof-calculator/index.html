@@ -8,20 +8,64 @@
     name="description"
     content="Interactive US roof replacement cost estimator by square footage, roof pitch, material tier, and scope. Built by QuoteCraft Studio on $0/mo serverless architecture."
   />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:site_name" content="QuoteCraft Studio" />
   <meta property="og:title" content="Instant US Roof Replacement Quote Calculator — QuoteCraft Studio" />
   <meta
     property="og:description"
     content="Preview a sub-second mobile-first roof replacement estimator with real US roofing square math, material tiers, and zero-backend lead capture."
   />
   <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Instant US Roof Replacement Quote Calculator — QuoteCraft Studio" />
+  <meta
+    name="twitter:description"
+    content="Interactive US roof replacement cost estimator by square footage, roof pitch, material tier, and waste factor."
+  />
   <meta name="theme-color" content="#F5F4EF" />
   <link
     rel="icon"
     type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23162A45'/%3E%3Cpath d='M14 35L32 19l18 16' stroke='%23E89C73' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M21 34v13h22V34' stroke='%23FFFFFF' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
   />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Instant US Roof Replacement Quote Calculator",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "description": "Standalone US roof replacement estimator calculating roofing squares, pitch multiplier, waste factor, and financing preview.",
+      "creator": {
+        "@type": "Organization",
+        "name": "QuoteCraft Studio"
+      }
+    }
+  </script>
 
   <style>
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -96px;
+      z-index: 200;
+      background: #162a45;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      transition: top 0.15s ease;
+    }
+
+    .skip-link:focus-visible {
+      top: 12px;
+      outline: 3px solid #e89c73;
+      outline-offset: 2px;
+    }
+
     :root {
       --bg-canvas: #f5f4ef;
       --bg-surface: #ffffff;
@@ -1530,11 +1574,12 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <!-- Studio Interactive Demo Ribbon -->
   <div class="studio-ribbon" id="studio-ribbon">
     <div class="studio-ribbon-inner">
       <div class="ribbon-left">
-        <span class="ribbon-badge">Live Demo #1</span>
+        <span class="ribbon-badge">Live Demo #2</span>
         <span class="ribbon-text">Built by <strong>QuoteCraft Studio</strong> · $0/mo Serverless Architecture</span>
       </div>
       <div class="ribbon-actions">
@@ -1544,7 +1589,7 @@
     </div>
   </div>
 
-  <main class="page-shell">
+  <main class="page-shell" id="main-content">
     <!-- Fictional US Contractor Demo Header -->
     <header class="contractor-header">
       <div class="contractor-lockup">
@@ -1848,7 +1893,7 @@
         <p class="studio-banner-kicker">QuoteCraft Studio · Built For US Contractors</p>
         <h2 class="studio-banner-title">Want this calculator branded to your roofing company?</h2>
         <p class="studio-banner-sub">
-          We tailor pricing rules to your market, match your brand colors, and wire instant email + Google Sheets lead alerts on $0/mo serverless hosting—delivered in 5–10 days with 100% code ownership.
+          We tailor pricing rules to your market, match your brand colors, and wire instant email + Google Sheets lead alerts on $0/mo serverless hosting—delivered in 3–7 days with 100% code ownership.
         </p>
       </div>
       <div class="studio-banner-actions">
@@ -1863,7 +1908,7 @@
     </section>
 
     <footer class="page-footer">
-      <div id="footer-credit">Interactive Demo by Wahyu Pamungkas — Founder, QuoteCraft Studio · $0/mo Serverless Architecture</div>
+      <div id="footer-credit">Interactive Demo #2 by Wahyu Pamungkas — Founder, QuoteCraft Studio · $0/mo Serverless Architecture</div>
     </footer>
   </main>
 
@@ -2166,7 +2211,7 @@
       document.getElementById("demo-company-name").textContent = cfg.demoCompany.name;
       document.getElementById("demo-service-area").textContent = cfg.demoCompany.serviceArea;
       document.getElementById("footer-credit").textContent =
-        `Interactive Demo by ${cfg.studio.founderSignature} · $0/mo Serverless Architecture · © ${new Date().getFullYear()}`;
+        `Interactive Demo #2 by ${cfg.studio.founderSignature} · $0/mo Serverless Architecture · © ${new Date().getFullYear()}`;
 
       if (!cfg.studio.showStudioRibbon) {
         document.getElementById("studio-ribbon").style.display = "none";

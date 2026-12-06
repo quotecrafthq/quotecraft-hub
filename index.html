@@ -6,15 +6,62 @@
   <title>QuoteCraft Studio | Serverless Instant Quote Systems for US Roofing &amp; Remodeling</title>
   <meta name="description" content="QuoteCraft Studio builds high-converting landing pages, interactive multi-step instant quote calculators, and $0/month serverless Google Sheets &amp; Drive workflows for US roofing and remodeling contractors." />
   <meta name="theme-color" content="#161B22" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:site_name" content="QuoteCraft Studio" />
   <meta property="og:title" content="QuoteCraft Studio — Instant Quote Systems for US Roofing &amp; Remodeling" />
   <meta property="og:description" content="Turn paid and local clicks into pre-qualified roofing &amp; remodeling estimates with compressed jobsite photo capture and $0/month recurring SaaS fees." />
   <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="QuoteCraft Studio — Instant Quote Systems for US Roofing &amp; Remodeling" />
+  <meta name="twitter:description" content="Sub-second landing pages, interactive multi-step quote calculators, and $0/mo serverless Google Workspace lead pipelines for US contractors." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23161B22'/%3E%3Cpath d='M6 17.5L16 8l10 9.5M10 15.5V24h12v-8.5' stroke='%23E58B5B' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "QuoteCraft Studio",
+      "description": "Serverless web engineering and workflow automation studio building instant quote calculators and $0/month Google Workspace lead pipelines for US roofing and remodeling contractors.",
+      "founder": {
+        "@type": "Person",
+        "name": "Wahyu Pamungkas"
+      },
+      "email": "mailto:quotecrafthq@gmail.com",
+      "priceRange": "$550–$2,100",
+      "areaServed": "US",
+      "sameAs": [
+        "https://github.com/quotecrafthq",
+        "https://www.fiverr.com/quotecrafthq",
+        "https://www.instagram.com/quotecraft.hq"
+      ]
+    }
+  </script>
 
   <style>
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -96px;
+      z-index: 200;
+      background: #161B22;
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      transition: top 0.15s ease;
+    }
+
+    .skip-link:focus-visible {
+      top: 12px;
+      outline: 3px solid #E58B5B;
+      outline-offset: 2px;
+    }
+
     :root {
       --brand-primary: #161B22;
       --brand-primary-soft: #212832;
@@ -458,7 +505,8 @@
       background: transparent;
       border: none;
       border-radius: 7px;
-      padding: 9px 10px;
+      min-height: 40px;
+      padding: 10px 12px;
       font-size: 13px;
       font-weight: 600;
       color: var(--ink-secondary);
@@ -468,6 +516,11 @@
 
     .preview-tab:hover {
       color: var(--ink-primary);
+    }
+
+    .preview-tab:focus-visible {
+      outline: 2px solid var(--brand-accent);
+      outline-offset: 2px;
     }
 
     .preview-tab[aria-selected="true"] {
@@ -1574,6 +1627,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to main content</a>
   <!-- Sticky Header -->
   <header class="site-header">
     <div class="container header-inner">
@@ -1668,7 +1722,7 @@
           </div>
 
           <div class="preview-photo-wrap">
-            <img id="previewPhotoImg" alt="Completed residential roofing and remodeling architecture" loading="eager" />
+            <img id="previewPhotoImg" alt="Completed residential roofing and remodeling architecture" loading="eager" decoding="async" fetchpriority="high" />
             <div class="preview-photo-overlay">
               <div>
                 <div class="preview-client-label">Flagship Template · Austin, TX</div>
