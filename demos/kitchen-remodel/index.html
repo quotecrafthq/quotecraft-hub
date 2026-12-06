@@ -1,0 +1,2830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kitchen &amp; Bathroom Remodel Instant Quote Calculator — QuoteCraft Studio Live Demo</title>
+  <meta
+    name="description"
+    content="Interactive US kitchen and bathroom remodel cost calculator by square footage, layout scope, finish grade, and trade upgrades with client-side photo compression. Built by QuoteCraft Studio on $0/mo serverless architecture."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#161B22" />
+  <meta property="og:site_name" content="QuoteCraft Studio" />
+  <meta property="og:title" content="Kitchen &amp; Bathroom Remodel Instant Quote Calculator — QuoteCraft Studio Live Demo" />
+  <meta
+    property="og:description"
+    content="Calculate a transparent US kitchen or bathroom remodel budget in 60 seconds with Good/Better/Best finish tiers, itemized breakdown, and compressed jobsite photo capture."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kitchen &amp; Bathroom Remodel Instant Quote Calculator — QuoteCraft Studio" />
+  <meta
+    name="twitter:description"
+    content="Interactive US kitchen &amp; bath remodel estimator with layout scope, finish tiers, client-side photo compression, and $0/mo serverless lead capture."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161B22'/%3E%3Crect x='14' y='18' width='36' height='28' rx='4' fill='none' stroke='%23E58B5B' stroke-width='3.2'/%3E%3Cpath d='M14 31h36M32 31v15' stroke='%23FFFFFF' stroke-width='2.8' stroke-linecap='round'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Oakline Design & Build Kitchen & Bathroom Remodel Instant Quote Calculator",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "description": "Interactive US kitchen and bathroom remodeling cost calculator with layout scope, Good/Better/Best finish grades, trade upgrades, and browser photo compression built by QuoteCraft Studio.",
+      "creator": {
+        "@type": "Organization",
+        "name": "QuoteCraft Studio"
+      }
+    }
+  </script>
+
+  <style>
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -96px;
+      z-index: 200;
+      background: #161B22;
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      transition: top 0.15s ease;
+    }
+
+    .skip-link:focus-visible {
+      top: 12px;
+      outline: 3px solid #E58B5B;
+      outline-offset: 2px;
+    }
+
+    :root {
+      --brand-primary: #161B22;
+      --brand-primary-soft: #222933;
+      --brand-accent: #B84A24;
+      --brand-accent-hover: #993C1C;
+      --brand-accent-soft: rgba(184, 74, 36, 0.085);
+      --brand-accent-ring: rgba(184, 74, 36, 0.24);
+      --surface-bg: #F6F4EF;
+      --surface-elevated: #FFFFFF;
+      --surface-muted: #EFECE5;
+      --surface-hover: #FAF8F4;
+      --ink-primary: #15191E;
+      --ink-secondary: #434B56;
+      --ink-muted: #66707D;
+      --border-subtle: #E3DED4;
+      --border-strong: #CCC5B8;
+      --status-success: #1D6B48;
+      --status-success-bg: #EAF6F0;
+      --status-danger: #B42318;
+      --status-danger-bg: #FEF3F2;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --shadow-soft: 0 1px 3px rgba(21, 25, 30, 0.05), 0 6px 18px -6px rgba(21, 25, 30, 0.07);
+      --shadow-card: 0 1px 2px rgba(21, 25, 30, 0.04), 0 14px 36px -12px rgba(21, 25, 30, 0.11);
+      --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --max-w: 1180px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--surface-bg);
+      color: var(--ink-primary);
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.55;
+      padding-bottom: 88px;
+    }
+
+    @media (min-width: 980px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Studio Demo Ribbon */
+    .studio-ribbon {
+      background: var(--brand-primary);
+      color: #E7ECF2;
+      font-size: 12.5px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .studio-ribbon-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+    }
+
+    .ribbon-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .ribbon-badge {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(229, 139, 91, 0.18);
+      color: #F4A97E;
+      border: 1px solid rgba(229, 139, 91, 0.34);
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .ribbon-text strong {
+      color: #FFFFFF;
+    }
+
+    .ribbon-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ribbon-link,
+    .ribbon-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      transition: background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .ribbon-link {
+      color: #E7ECF2;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .ribbon-link:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .ribbon-cta {
+      background: var(--brand-accent);
+      color: #FFFFFF;
+      border: 1px solid transparent;
+    }
+
+    .ribbon-cta:hover {
+      background: var(--brand-accent-hover);
+    }
+
+    .ribbon-link:focus-visible,
+    .ribbon-cta:focus-visible {
+      outline: 2px solid #E58B5B;
+      outline-offset: 2px;
+    }
+
+    /* Main Container */
+    .page-shell {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 20px 20px 56px;
+    }
+
+    /* Contractor Header */
+    .contractor-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 20px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 20px;
+    }
+
+    .contractor-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .contractor-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      background: var(--brand-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contractor-name {
+      font-family: var(--font-display);
+      font-size: 16.5px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      line-height: 1.2;
+    }
+
+    .contractor-area {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .rating-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .rating-star {
+      color: #C47F17;
+      letter-spacing: 0.04em;
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 16px;
+      background: var(--brand-primary);
+      color: #FFFFFF;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background-color 0.16s ease, transform 0.12s ease;
+    }
+
+    .header-cta:hover {
+      background: var(--brand-primary-soft);
+      transform: translateY(-1px);
+    }
+
+    /* Intro Hero Sheet */
+    .hero-sheet {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 22px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero-sheet {
+        grid-template-columns: 1.2fr 0.8fr;
+        padding: 30px 32px;
+        gap: 32px;
+      }
+    }
+
+    .hero-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-accent);
+      margin: 0 0 10px;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3.6vw, 40px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      color: var(--ink-primary);
+      margin: 0 0 12px;
+    }
+
+    .hero-desc {
+      margin: 0 0 18px;
+      font-size: 15.5px;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+    }
+
+    .hero-proof-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .hero-proof-item {
+      background: var(--surface-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .hero-proof-val {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--ink-primary);
+    }
+
+    .hero-proof-lbl {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .hero-visual {
+      margin: 0;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      background: #1C222B;
+      position: relative;
+    }
+
+    .hero-visual img {
+      display: block;
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    @media (min-width: 900px) {
+      .hero-visual img {
+        height: 255px;
+      }
+    }
+
+    .hero-visual-cap {
+      padding: 10px 14px;
+      background: var(--brand-primary);
+      color: #E7ECF2;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .hero-visual-cap strong {
+      color: #FFFFFF;
+    }
+
+    /* Two-Column Calculator Workspace */
+    .calc-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    @media (min-width: 980px) {
+      .calc-layout {
+        grid-template-columns: 1.32fr 0.88fr;
+      }
+    }
+
+    .controls-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .panel {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .panel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .panel-step {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--brand-accent);
+      margin-bottom: 3px;
+    }
+
+    .panel-title {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      margin: 0;
+    }
+
+    .panel-hint {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Selectable Option Cards */
+    .option-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 580px) {
+      .option-grid-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .option-grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .option-grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .choice-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+      width: 100%;
+      min-height: 82px;
+      padding: 14px 15px;
+      background: var(--surface-bg);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease, transform 0.12s ease;
+    }
+
+    .choice-card:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .choice-card:focus-visible {
+      outline: 2px solid var(--brand-accent);
+      outline-offset: 2px;
+    }
+
+    .choice-card[aria-pressed="true"] {
+      background: var(--surface-elevated);
+      border-color: var(--brand-accent);
+      box-shadow: 0 0 0 3px var(--brand-accent-soft), var(--shadow-soft);
+    }
+
+    .choice-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .choice-name {
+      font-family: var(--font-display);
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .choice-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: var(--brand-accent-soft);
+      color: var(--brand-accent);
+      white-space: nowrap;
+    }
+
+    .choice-tag.savings {
+      background: var(--status-success-bg);
+      color: var(--status-success);
+    }
+
+    .choice-desc {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      line-height: 1.4;
+    }
+
+    .choice-price-note {
+      margin-top: auto;
+      padding-top: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    /* Square Footage Slider */
+    .slider-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .slider-readout {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--brand-accent);
+      letter-spacing: -0.02em;
+    }
+
+    .slider-readout span {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-left: 4px;
+    }
+
+    .range-input {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--surface-muted);
+      accent-color: var(--brand-accent);
+      cursor: pointer;
+    }
+
+    .slider-bounds {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 6px;
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .preset-btn {
+      min-height: 38px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-bg);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .preset-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--ink-primary);
+    }
+
+    .preset-btn.is-active {
+      background: var(--brand-primary);
+      border-color: var(--brand-primary);
+      color: #FFFFFF;
+    }
+
+    .preset-btn:focus-visible {
+      outline: 2px solid var(--brand-accent);
+      outline-offset: 2px;
+    }
+
+    /* Upgrades Checklist */
+    .addon-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .addon-list {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .addon-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      padding: 12px 13px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border-subtle);
+      background: var(--surface-bg);
+      cursor: pointer;
+      min-height: 62px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .addon-item:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+    }
+
+    .addon-item.is-checked {
+      background: var(--surface-elevated);
+      border-color: var(--brand-accent);
+      box-shadow: 0 0 0 2px var(--brand-accent-soft);
+    }
+
+    .addon-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin: 2px 0 0;
+      accent-color: var(--brand-accent);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .addon-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .addon-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      line-height: 1.3;
+    }
+
+    .addon-meta {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* Timeline Pills */
+    .timeline-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .timeline-btn {
+      min-height: 52px;
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border-subtle);
+      background: var(--surface-bg);
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .timeline-btn:hover {
+      border-color: var(--border-strong);
+    }
+
+    .timeline-btn[aria-pressed="true"] {
+      background: var(--surface-elevated);
+      border-color: var(--brand-accent);
+      box-shadow: 0 0 0 3px var(--brand-accent-soft);
+    }
+
+    .timeline-btn:focus-visible {
+      outline: 2px solid var(--brand-accent);
+      outline-offset: 2px;
+    }
+
+    .timeline-main {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .timeline-sub {
+      display: block;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* Right Column Sticky Estimate Summary */
+    .summary-column {
+      position: static;
+    }
+
+    @media (min-width: 980px) {
+      .summary-column {
+        position: sticky;
+        top: 20px;
+      }
+    }
+
+    .summary-sheet {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .summary-top {
+      background: var(--brand-primary);
+      color: #FFFFFF;
+      padding: 22px;
+    }
+
+    .summary-kicker {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .summary-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #B4C0CE;
+    }
+
+    .live-pill {
+      font-size: 11px;
+      font-weight: 700;
+      color: #A7E3C5;
+      background: rgba(29, 107, 72, 0.35);
+      border: 1px solid rgba(167, 227, 197, 0.3);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .estimate-range {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3vw, 35px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: #FFFFFF;
+    }
+
+    .financing-line {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      color: #C7D1DC;
+    }
+
+    .financing-amount {
+      font-weight: 700;
+      color: #F4A97E;
+    }
+
+    .summary-specs-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-bottom: 1px solid var(--border-subtle);
+      background: var(--surface-bg);
+    }
+
+    .s-spec {
+      padding: 12px 10px;
+      text-align: center;
+      border-right: 1px solid var(--border-subtle);
+    }
+
+    .s-spec:last-child {
+      border-right: none;
+    }
+
+    .s-spec-val {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink-primary);
+    }
+
+    .s-spec-lbl {
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .breakdown-box {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .breakdown-title {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin: 0 0 12px;
+    }
+
+    .breakdown-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .breakdown-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+
+    .breakdown-row strong {
+      color: var(--ink-primary);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .breakdown-row.is-credit {
+      color: var(--status-success);
+    }
+
+    .breakdown-row.is-credit strong {
+      color: var(--status-success);
+    }
+
+    .summary-actions {
+      padding: 18px 20px 20px;
+    }
+
+    .cta-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 46px;
+      padding: 12px 18px;
+      background: var(--brand-accent);
+      color: #FFFFFF;
+      border: none;
+      border-radius: var(--radius-md);
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.16s ease, transform 0.12s ease;
+    }
+
+    .cta-primary:hover {
+      background: var(--brand-accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .cta-primary:focus-visible {
+      outline: 2px solid var(--brand-primary);
+      outline-offset: 2px;
+    }
+
+    .cta-secondary-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 12px;
+      background: var(--surface-bg);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-muted);
+    }
+
+    .btn-secondary:focus-visible {
+      outline: 2px solid var(--brand-accent);
+      outline-offset: 2px;
+    }
+
+    .summary-disclaimer {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      line-height: 1.45;
+      margin: 12px 0 0;
+    }
+
+    /* Lead Capture & Canvas Photo Upload Section */
+    .lead-section {
+      margin-top: 26px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    @media (min-width: 768px) {
+      .lead-section {
+        padding: 30px 32px;
+      }
+    }
+
+    .lead-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .mode-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--status-success-bg);
+      color: var(--status-success);
+      border: 1px solid rgba(29, 107, 72, 0.2);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .form-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .field-full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      margin-bottom: 6px;
+    }
+
+    .field input[type="text"],
+    .field input[type="email"],
+    .field input[type="tel"],
+    .field textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 13px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-strong);
+      background: #FFFFFF;
+      color: var(--ink-primary);
+      font-size: 14.5px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .field textarea {
+      min-height: 88px;
+      resize: vertical;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--brand-accent);
+      box-shadow: 0 0 0 3px var(--brand-accent-soft);
+    }
+
+    /* Photo Dropzone */
+    .photo-box {
+      border: 1.5px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      background: var(--surface-bg);
+      padding: 16px;
+    }
+
+    .photo-box-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .photo-upload-label {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--brand-primary);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .photo-upload-label:hover {
+      background: var(--brand-primary-soft);
+    }
+
+    .sr-only-input {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .photo-status {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-top: 8px;
+    }
+
+    .photo-thumbs {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .photo-thumb-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .photo-thumb-card img {
+      width: 100%;
+      height: 92px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-thumb-meta {
+      padding: 7px 9px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 11px;
+      color: var(--ink-secondary);
+    }
+
+    .photo-remove-btn {
+      min-height: 36px;
+      padding: 4px 8px;
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-bg);
+      color: var(--status-danger);
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .hp-field {
+      position: absolute;
+      left: -9999px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .form-footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 6px;
+    }
+
+    .form-note {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      max-width: 56ch;
+    }
+
+    .form-error {
+      display: none;
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--status-danger-bg);
+      color: var(--status-danger);
+      border: 1px solid rgba(180, 35, 24, 0.25);
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+
+    .form-error.is-visible {
+      display: block;
+    }
+
+    /* Demo Confirmation + Payload Inspector */
+    .result-card {
+      display: none;
+      margin-top: 18px;
+      padding: 20px;
+      border-radius: var(--radius-md);
+      background: var(--status-success-bg);
+      border: 1px solid rgba(29, 107, 72, 0.28);
+    }
+
+    .result-card.is-visible {
+      display: block;
+    }
+
+    .result-title {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--status-success);
+      margin: 0 0 6px;
+    }
+
+    .result-desc {
+      font-size: 14px;
+      color: var(--ink-primary);
+      margin: 0 0 14px;
+    }
+
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .payload-pre {
+      display: none;
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: #161B22;
+      color: #E7ECF2;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.5;
+      overflow-x: auto;
+      max-height: 320px;
+    }
+
+    .payload-pre.is-open {
+      display: block;
+    }
+
+    /* QuoteCraft Studio CTA Banner */
+    .studio-banner {
+      margin-top: 28px;
+      background: var(--brand-primary);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .studio-banner {
+        padding: 32px 36px;
+      }
+    }
+
+    .studio-banner-kicker {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #F4A97E;
+      margin: 0 0 6px;
+    }
+
+    .studio-banner-title {
+      font-family: var(--font-display);
+      font-size: clamp(20px, 2.5vw, 26px);
+      font-weight: 800;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .studio-banner-sub {
+      margin: 0;
+      font-size: 14px;
+      color: #C7D1DC;
+      max-width: 60ch;
+    }
+
+    .studio-banner-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-copper {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: var(--brand-accent);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      transition: background-color 0.16s ease;
+    }
+
+    .btn-copper:hover {
+      background: var(--brand-accent-hover);
+    }
+
+    .btn-ghost-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: background-color 0.16s ease;
+    }
+
+    .btn-ghost-light:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .page-footer {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .footer-demo-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 16px;
+      font-size: 12.5px;
+    }
+
+    .footer-demo-links a {
+      color: var(--ink-secondary);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Mobile Sticky Bottom Bar */
+    .mobile-sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 90;
+      background: var(--brand-primary);
+      color: #FFFFFF;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 10px 16px;
+      box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.18);
+    }
+
+    @media (min-width: 980px) {
+      .mobile-sticky-bar {
+        display: none;
+      }
+    }
+
+    .mobile-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .mobile-bar-lbl {
+      font-size: 11px;
+      color: #B4C0CE;
+    }
+
+    .mobile-bar-price {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .mobile-bar-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      background: var(--brand-accent);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 18px;
+      bottom: 84px;
+      z-index: 150;
+      background: var(--brand-primary);
+      color: #FFFFFF;
+      padding: 11px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    @media (min-width: 980px) {
+      .toast {
+        bottom: 22px;
+      }
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media print {
+      .studio-ribbon, .mobile-sticky-bar, .studio-banner, .cta-secondary-row, .toast, .skip-link {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF;
+        padding-bottom: 0;
+      }
+      .panel, .summary-sheet, .hero-sheet, .contractor-header {
+        box-shadow: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- QuoteCraft Studio Demo Ribbon -->
+  <div class="studio-ribbon" id="studio-ribbon">
+    <div class="studio-ribbon-inner">
+      <div class="ribbon-left">
+        <span class="ribbon-badge">Live Demo #4</span>
+        <span class="ribbon-text">Built by <strong>QuoteCraft Studio</strong> · Kitchen &amp; Bath Remodel Estimator ($0/mo Stack)</span>
+      </div>
+      <div class="ribbon-actions">
+        <a class="ribbon-link" id="ribbon-hub-link" href="../../">&larr; Contact Hub</a>
+        <a class="ribbon-cta" href="#studio-cta">Customize For Your Brand</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="page-shell" id="main-content">
+    <!-- Fictional US Remodeling Contractor Header -->
+    <header class="contractor-header">
+      <div class="contractor-lockup">
+        <div class="contractor-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="3.5" y="5" width="17" height="14" rx="2.5" stroke="#E58B5B" stroke-width="2" />
+            <path d="M3.5 11.5h17M12 11.5V19" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div>
+          <div class="contractor-name" id="client-company-name">Oakline Design &amp; Build</div>
+          <div class="contractor-area" id="client-service-area">Denver &amp; Front Range, CO · Licensed Class-B Remodeler (Demo Sample)</div>
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="rating-chip" id="client-rating">
+          <span class="rating-star" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span>4.9 · 215+ Remodels (Sample)</span>
+        </span>
+        <a href="#remodel-calculator" class="header-cta">Start Estimate &darr;</a>
+      </div>
+    </header>
+
+    <!-- Hero Sheet -->
+    <section class="hero-sheet" aria-labelledby="hero-heading">
+      <div>
+        <p class="hero-kicker" id="hero-kicker">Kitchen &amp; Bathroom Remodel Estimator · 2026 US Market Pricing</p>
+        <h1 class="hero-title" id="hero-heading">Know Your Real Kitchen or Bath Remodel Budget in 60 Seconds.</h1>
+        <p class="hero-desc" id="hero-desc">
+          Select your room type, approximate square footage, layout complexity, and finish tier to preview an itemized installed investment range—before booking a design walk-through.
+        </p>
+        <div class="hero-proof-row">
+          <div class="hero-proof-item">
+            <div class="hero-proof-val">Itemized Scope</div>
+            <div class="hero-proof-lbl">Materials, trades &amp; permits separated</div>
+          </div>
+          <div class="hero-proof-item">
+            <div class="hero-proof-val">5% Bundle Credit</div>
+            <div class="hero-proof-lbl">Auto-applied on Kitchen + Bath projects</div>
+          </div>
+          <div class="hero-proof-item">
+            <div class="hero-proof-val">Zero Sales Pressure</div>
+            <div class="hero-proof-lbl">Optional room photos for tighter quotes</div>
+          </div>
+        </div>
+      </div>
+
+      <figure class="hero-visual">
+        <img
+          id="hero-kitchen-img"
+          alt="Custom white oak kitchen remodel with quartz waterfall island and warm brass fixtures"
+          loading="eager"
+          decoding="async"
+          fetchpriority="high"
+        />
+        <figcaption class="hero-visual-cap">
+          <span><strong>Cherry Creek Kitchen &amp; Bath</strong> · 5-Week Build</span>
+          <span class="tabular">Mid-Range → Custom</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Main Interactive Calculator Layout -->
+    <section class="calc-layout" id="remodel-calculator" aria-label="Kitchen and Bathroom Remodel Calculator">
+      <div class="controls-stack">
+        <!-- Step 1: Space Type -->
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-step">Step 1 · Room Scope</div>
+              <h2 class="panel-title">Which space are you remodeling?</h2>
+            </div>
+            <span class="panel-hint">Adjusts trade rates &amp; build schedule</span>
+          </div>
+          <div class="option-grid-2" id="room-type-grid" role="group" aria-label="Room scope options"></div>
+        </div>
+
+        <!-- Step 2: Room Size -->
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-step">Step 2 · Approximate Footprint</div>
+              <h2 class="panel-title">Estimated Room Size</h2>
+            </div>
+            <span class="panel-hint" id="sqft-guidance">Typical US kitchen: 150–250 sq ft</span>
+          </div>
+          <div class="slider-header">
+            <label for="sqft-slider" style="font-weight: 600; color: var(--ink-secondary);">Total Remodel Area</label>
+            <div class="slider-readout tabular" id="sqft-readout">200<span>sq ft</span></div>
+          </div>
+          <input type="range" id="sqft-slider" class="range-input" min="80" max="450" step="10" value="200" aria-label="Estimated room square footage" />
+          <div class="slider-bounds tabular">
+            <span id="sqft-min-label">80 sq ft</span>
+            <span id="sqft-max-label">450 sq ft</span>
+          </div>
+          <div class="preset-row" id="sqft-presets" role="group" aria-label="Quick room size presets"></div>
+        </div>
+
+        <!-- Step 3: Layout & Structural Scope -->
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-step">Step 3 · Structural &amp; Plumbing</div>
+              <h2 class="panel-title">Are you changing the floorplan?</h2>
+            </div>
+            <span class="panel-hint">Major driver of plumbing &amp; electrical labor</span>
+          </div>
+          <div class="option-grid-3" id="layout-grid" role="group" aria-label="Layout complexity options"></div>
+        </div>
+
+        <!-- Step 4: Finish & Material Grade -->
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-step">Step 4 · Material &amp; Finish Tier</div>
+              <h2 class="panel-title">Choose Your Finish Level (Good / Better / Best)</h2>
+            </div>
+            <span class="panel-hint">Cabinetry, stone slabs, tile &amp; fixtures</span>
+          </div>
+          <div class="option-grid-3" id="grade-grid" role="group" aria-label="Finish grade options"></div>
+        </div>
+
+        <!-- Step 5: Optional Trade Upgrades -->
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-step">Step 5 · Optional Upgrades</div>
+              <h2 class="panel-title">Add-On Features &amp; Allowances</h2>
+            </div>
+            <span class="panel-hint">Toggle any items to update live math</span>
+          </div>
+          <div class="addon-list" id="addons-grid"></div>
+        </div>
+
+        <!-- Step 6: Timeline -->
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-step">Step 6 · Target Schedule</div>
+              <h2 class="panel-title">When do you plan to start?</h2>
+            </div>
+            <span class="panel-hint">Helps prioritize design &amp; permit lead times</span>
+          </div>
+          <div class="timeline-row" id="timeline-grid" role="group" aria-label="Project timeline options"></div>
+        </div>
+      </div>
+
+      <!-- Sticky Right Summary Sheet -->
+      <aside class="summary-column" aria-label="Live remodel estimate summary">
+        <div class="summary-sheet">
+          <div class="summary-top" aria-live="polite">
+            <div class="summary-kicker">
+              <span class="summary-label">Estimated Installed Investment</span>
+              <span class="live-pill">Live Math</span>
+            </div>
+            <div class="estimate-range tabular" id="summary-range">$36,400 – $44,600</div>
+            <div class="financing-line">
+              <span>Est. Financing (120 mo · 8.99%)</span>
+              <span class="financing-amount tabular" id="summary-monthly">$461 – $565/mo</span>
+            </div>
+          </div>
+
+          <div class="summary-specs-strip">
+            <div class="s-spec">
+              <div class="s-spec-val tabular" id="spec-sqft">200 sq ft</div>
+              <div class="s-spec-lbl">Footprint</div>
+            </div>
+            <div class="s-spec">
+              <div class="s-spec-val tabular" id="spec-duration">4–6 wks</div>
+              <div class="s-spec-lbl">Est. Build</div>
+            </div>
+            <div class="s-spec">
+              <div class="s-spec-val" id="spec-grade">Mid-Range</div>
+              <div class="s-spec-lbl">Finish Tier</div>
+            </div>
+          </div>
+
+          <div class="breakdown-box">
+            <h3 class="breakdown-title">Transparent Itemized Breakdown</h3>
+            <ul class="breakdown-list" id="breakdown-list"></ul>
+          </div>
+
+          <div class="summary-actions">
+            <a href="#lead-capture-section" class="cta-primary" id="summary-lock-cta">
+              <span>Lock In Written Proposal</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <div class="cta-secondary-row">
+              <button type="button" class="btn-secondary" id="copy-estimate-btn">Copy Breakdown</button>
+              <button type="button" class="btn-secondary" id="print-estimate-btn">Print / PDF</button>
+            </div>
+            <p class="summary-disclaimer">
+              *Indicative 2026 US remodeling range including licensed trade labor, finish allowances, and standard jobsite protection. Final fixed price confirmed after on-site measurements.
+            </p>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Lead Capture + Client-Side Canvas Photo Compression -->
+    <section class="lead-section" id="lead-capture-section" aria-labelledby="lead-heading">
+      <div class="lead-head">
+        <div>
+          <div class="panel-step">Final Step · Written Fixed-Price Proposal</div>
+          <h2 class="panel-title" id="lead-heading">Send Your Estimate + Optional Room Photos</h2>
+          <p style="margin: 4px 0 0; font-size: 14px; color: var(--ink-secondary);">
+            Your selected room scope, finish grade, and itemized range are automatically attached—no repeating yourself on the phone.
+          </p>
+        </div>
+        <span class="mode-badge" id="backend-mode-badge">Demo Mode · Payload Inspector Ready</span>
+      </div>
+
+      <form id="remodel-lead-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="lead-name">Full Name *</label>
+            <input type="text" id="lead-name" name="name" placeholder="e.g., Rachel Bennett" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="lead-phone">Mobile Phone (for Scheduling) *</label>
+            <input type="tel" id="lead-phone" name="phone" placeholder="(303) 555-0148" autocomplete="tel" required />
+          </div>
+          <div class="field">
+            <label for="lead-email">Email Address *</label>
+            <input type="email" id="lead-email" name="email" placeholder="rachel@example.com" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="lead-zip">Property ZIP Code *</label>
+            <input type="text" id="lead-zip" name="zip" placeholder="80206" inputmode="numeric" maxlength="10" autocomplete="postal-code" required />
+          </div>
+
+          <div class="field field-full">
+            <div class="photo-box">
+              <div class="photo-box-top">
+                <div>
+                  <div style="font-size: 13.5px; font-weight: 700; color: var(--ink-primary);">
+                    Optional: Attach Current Kitchen or Bath Photos (Up to 3)
+                  </div>
+                  <div style="font-size: 12px; color: var(--ink-muted);">
+                    Compressed automatically in your browser via HTML5 <code>&lt;canvas&gt;</code> (~80–90% smaller) before upload.
+                  </div>
+                </div>
+                <label for="photo-input" class="photo-upload-label">
+                  + Add Room Photos
+                </label>
+                <input
+                  type="file"
+                  id="photo-input"
+                  class="sr-only-input"
+                  accept="image/*"
+                  multiple
+                  aria-label="Upload optional kitchen or bathroom photos"
+                />
+              </div>
+              <div class="photo-status" id="photo-status" aria-live="polite">No photos attached yet (optional).</div>
+              <div class="photo-thumbs" id="photo-thumbs"></div>
+            </div>
+          </div>
+
+          <div class="field field-full">
+            <label for="lead-notes">Project Notes or Must-Haves (Optional)</label>
+            <textarea
+              id="lead-notes"
+              name="notes"
+              placeholder="e.g., Looking for white oak shaker cabinets, quartz waterfall island, or converting tub to walk-in curbless shower..."
+            ></textarea>
+          </div>
+
+          <!-- Anti-spam honeypot -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="lead-company-site">Website</label>
+            <input type="text" id="lead-company-site" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="field-full form-footer-row">
+            <p class="form-note" id="form-mode-note">
+              Demo Mode active: generates a local confirmation ticket + inspects the exact JSON payload routed to Google Sheets, Drive &amp; Gmail once connected in <code>CLIENT_CONFIG</code>.
+            </p>
+            <button type="submit" class="cta-primary" id="submit-lead-btn" style="width: auto; min-width: 240px;">
+              <span>Request Written Quote</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="form-error" id="form-error" role="alert"></div>
+      </form>
+
+      <div class="result-card" id="result-card" aria-live="polite">
+        <h3 class="result-title" id="result-title">Estimate Ticket Created</h3>
+        <p class="result-desc" id="result-desc"></p>
+        <div class="result-actions">
+          <button type="button" class="btn-secondary" id="toggle-payload-btn">Inspect Serverless JSON Payload</button>
+          <button type="button" class="btn-secondary" id="reset-form-btn">Test Another Estimate</button>
+        </div>
+        <pre class="payload-pre" id="payload-pre"></pre>
+      </div>
+    </section>
+
+    <!-- QuoteCraft Studio Banner -->
+    <section class="studio-banner" id="studio-cta" aria-label="QuoteCraft Studio custom build offer">
+      <div>
+        <p class="studio-banner-kicker">QuoteCraft Studio · Built For US Remodeling Contractors &amp; Agencies</p>
+        <h2 class="studio-banner-title">Launch this Kitchen &amp; Bath Estimator under your brand in 3–7 days.</h2>
+        <p class="studio-banner-sub">
+          Tailored to your regional pricing, material tiers, and service areas—wired to Google Sheets CRM, Drive photo folders, and instant email alerts on $0/mo serverless hosting with 100% ownership.
+        </p>
+      </div>
+      <div class="studio-banner-actions">
+        <a class="btn-copper" id="banner-book-btn" href="https://cal.com/quotecrafthq/15min" target="_blank" rel="noopener noreferrer">
+          <span>Book a Free 15-Min Call</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="btn-ghost-light" id="banner-hub-btn" href="../../">
+          <span>&larr; Back to Contact Hub</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <div class="footer-demo-links" aria-label="Other QuoteCraft Studio Live Demos">
+        <a href="../../">QuoteCraft Studio Hub</a>
+        <a href="../summit-ridge/">Live Demo #1: Flagship 4-Step</a>
+        <a href="../roof-calculator/">Live Demo #2: Roof Calculator</a>
+        <a href="../roofing-landing/">Live Demo #3: Storm &amp; Kitchen Page</a>
+      </div>
+      <div id="footer-credit">Interactive Demo #4 by Wahyu Pamungkas — Founder, QuoteCraft Studio · $0/mo Serverless Architecture</div>
+    </footer>
+  </main>
+
+  <!-- Mobile Sticky Bottom Summary -->
+  <div class="mobile-sticky-bar" aria-label="Quick remodel estimate summary">
+    <div class="mobile-bar-inner">
+      <div>
+        <div class="mobile-bar-lbl" id="mobile-bar-meta">Full Kitchen · 200 sq ft · Mid-Range</div>
+        <div class="mobile-bar-price tabular" id="mobile-bar-price">$36,400 – $44,600</div>
+      </div>
+      <a href="#lead-capture-section" class="mobile-bar-cta">Lock In Quote &rarr;</a>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Embedded Optimized Architectural Kitchen WebP (Zero External Image Dependencies) -->
+  <script id="qc-kitchen-media" type="application/json">{"hero":"data:image/webp;base64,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"}</script>
+
+  <script>
+    // =========================================================================
+    // CLIENT_CONFIG — 5-MINUTE US REMODELER CUSTOMIZATION BLOCK
+    // Edit ONLY this block to rebrand company info, regional pricing & endpoint.
+    // =========================================================================
+    const CLIENT_CONFIG = {
+      company: {
+        name: "Oakline Design & Build",
+        serviceArea: "Denver & Front Range, CO · Licensed Class-B Remodeler (Demo Sample)",
+        ratingText: "4.9 · 215+ Remodels (Sample)",
+        kicker: "Kitchen & Bathroom Remodel Estimator · 2026 US Market Pricing",
+        headline: "Know Your Real Kitchen or Bath Remodel Budget in 60 Seconds.",
+        subheadline:
+          "Select your room type, approximate square footage, layout complexity, and finish tier to preview an itemized installed investment range—before booking a design walk-through."
+      },
+
+      studio: {
+        founderSignature: "Wahyu Pamungkas — Founder, QuoteCraft Studio",
+        bookingUrl: "https://cal.com/quotecrafthq/15min",
+        hubUrl: "../../",
+        showStudioRibbon: true,
+        showStudioBanner: true
+      },
+
+      // Leave endpointUrl empty "" for Demo Mode (zero-backend + JSON Payload Inspector).
+      // Paste deployed Google Apps Script Web App (/exec) URL for Live Production Mode ($0/mo).
+      backend: {
+        endpointUrl: "",
+        maxPhotos: 3,
+        maxPhotoEdgePx: 1280,
+        jpegQuality: 0.78
+      },
+
+      pricing: {
+        regionalMultiplier: 1.0, // Adjust e.g. 1.20 for CA/NY/WA or 0.92 for Midwest/South
+        spreadPercent: 0.10,     // ±10% transparent low-to-high range
+        financingMonths: 120,
+        financingApr: 0.0899,
+        bundleDiscountRate: 0.05 // 5% trade mobilization credit on Kitchen + Bath bundle
+      },
+
+      roomTypes: [
+        {
+          id: "kitchen",
+          name: "Full Kitchen Remodel",
+          desc: "Cabinetry, countertops, backsplash, flooring, plumbing & lighting.",
+          tag: "Most Popular",
+          baseFixed: 14500,
+          perSqFt: 108,
+          minSqFt: 80,
+          maxSqFt: 450,
+          defaultSqFt: 200,
+          guidance: "Typical US kitchen: 150–250 sq ft",
+          weeks: "4–6 wks",
+          presets: [
+            { label: "Galley (110 sq ft)", val: 110 },
+            { label: "Standard (200 sq ft)", val: 200 },
+            { label: "Open Concept (300 sq ft)", val: 300 },
+            { label: "Chef's Kitchen (400 sq ft)", val: 400 }
+          ]
+        },
+        {
+          id: "primary-bath",
+          name: "Primary Bathroom",
+          desc: "Walk-in tile shower, double vanity, stone top, plumbing & ventilation.",
+          tag: "Spa Upgrade",
+          baseFixed: 9800,
+          perSqFt: 118,
+          minSqFt: 45,
+          maxSqFt: 220,
+          defaultSqFt: 110,
+          guidance: "Typical primary bath: 80–140 sq ft",
+          weeks: "3–4 wks",
+          presets: [
+            { label: "Compact (65 sq ft)", val: 65 },
+            { label: "Standard (110 sq ft)", val: 110 },
+            { label: "Spacious (160 sq ft)", val: 160 },
+            { label: "Luxury Suite (200 sq ft)", val: 200 }
+          ]
+        },
+        {
+          id: "guest-bath",
+          name: "Guest / Hall Bathroom",
+          desc: "Tub or shower surround, vanity, tile floor, toilet & crisp finishes.",
+          tag: "Fast Turnaround",
+          baseFixed: 6800,
+          perSqFt: 98,
+          minSqFt: 35,
+          maxSqFt: 120,
+          defaultSqFt: 55,
+          guidance: "Typical hall/guest bath: 40–70 sq ft",
+          weeks: "2–3 wks",
+          presets: [
+            { label: "Powder (35 sq ft)", val: 35 },
+            { label: "Standard (55 sq ft)", val: 55 },
+            { label: "Double Vanity (85 sq ft)", val: 85 }
+          ]
+        },
+        {
+          id: "kitchen-bath-bundle",
+          name: "Kitchen + Primary Bath",
+          desc: "Coordinated multi-room remodel with single mobilization & trade crew.",
+          tag: "Save 5%",
+          tagClass: "savings",
+          baseFixed: 24300,
+          perSqFt: 112,
+          minSqFt: 160,
+          maxSqFt: 620,
+          defaultSqFt: 310,
+          guidance: "Combined kitchen + primary bath footprint: 240–380 sq ft",
+          weeks: "6–9 wks",
+          isBundle: true,
+          presets: [
+            { label: "Compact (220 sq ft)", val: 220 },
+            { label: "Standard (310 sq ft)", val: 310 },
+            { label: "Large Home (440 sq ft)", val: 440 }
+          ]
+        }
+      ],
+
+      layouts: [
+        {
+          id: "same-footprint",
+          name: "Keep Existing Layout",
+          desc: "Fixtures, sink & appliances stay in current rough-in locations.",
+          flatCost: 0,
+          priceNote: "Included (Base)"
+        },
+        {
+          id: "minor-rework",
+          name: "Minor Layout Shift",
+          desc: "Relocate sink/island, expand shower footprint, or shift gas/electric.",
+          flatCost: 5600,
+          priceNote: "+$5,000 – $6,200"
+        },
+        {
+          id: "wall-removal",
+          name: "Open-Concept Wall Removal",
+          desc: "Structural header/beam, framing, HVAC & full trade rerouting.",
+          flatCost: 11800,
+          priceNote: "+$10,600 – $13,000"
+        }
+      ],
+
+      grades: [
+        {
+          id: "refresh",
+          name: "Builder-Plus",
+          shortName: "Builder-Plus",
+          desc: "Stock shaker cabinets, durable quartz/porcelain tile, brushed fixtures.",
+          multiplier: 1.0,
+          tag: "Value"
+        },
+        {
+          id: "midrange",
+          name: "Mid-Range Designer",
+          shortName: "Mid-Range",
+          desc: "Semi-custom wood cabinetry, Level-2 quartz, frameless glass & designer tile.",
+          multiplier: 1.32,
+          tag: "Most Popular"
+        },
+        {
+          id: "custom",
+          name: "Custom Architectural",
+          shortName: "Custom",
+          desc: "Inset custom millwork, waterfall stone slabs, luxury plumbing & lighting.",
+          multiplier: 1.76,
+          tag: "Luxury"
+        }
+      ],
+
+      addons: [
+        {
+          id: "permits-protection",
+          label: "Permits, ZipWall Dust Control & Floor Protection",
+          desc: "City permits, inspections, HEPA filtration & daily cleanup",
+          cost: 1550,
+          defaultChecked: true,
+          rooms: ["kitchen", "primary-bath", "guest-bath", "kitchen-bath-bundle"]
+        },
+        {
+          id: "lighting-pkg",
+          label: "Recessed LED & Under-Cabinet / Vanity Lighting",
+          desc: "Dimmer-controlled warm architectural LEDs + wiring",
+          cost: 1850,
+          defaultChecked: true,
+          rooms: ["kitchen", "primary-bath", "guest-bath", "kitchen-bath-bundle"]
+        },
+        {
+          id: "custom-island",
+          label: "Custom Kitchen Island + Seating Overhang",
+          desc: "Matching base cabinetry, electrical outlets & quartz slab",
+          cost: 3950,
+          defaultChecked: false,
+          rooms: ["kitchen", "kitchen-bath-bundle"]
+        },
+        {
+          id: "appliances",
+          label: "Pro-Grade Stainless Appliance Allowance",
+          desc: "36\" range/hood, counter-depth fridge & panel-ready dishwasher",
+          cost: 7800,
+          defaultChecked: false,
+          rooms: ["kitchen", "kitchen-bath-bundle"]
+        },
+        {
+          id: "heated-floors",
+          label: "Electric Radiant Heated Tile Flooring",
+          desc: "Programmable floor thermostat + uncoupling membrane",
+          cost: 2350,
+          defaultChecked: false,
+          rooms: ["primary-bath", "guest-bath", "kitchen-bath-bundle"]
+        },
+        {
+          id: "frameless-glass",
+          label: "Custom 3/8\" Frameless Glass Shower Enclosure",
+          desc: "Tempered low-iron glass with brushed brass or matte black hardware",
+          cost: 2650,
+          defaultChecked: false,
+          rooms: ["primary-bath", "guest-bath", "kitchen-bath-bundle"]
+        },
+        {
+          id: "soaking-tub",
+          label: "Freestanding Soaking Tub + Floor-Mount Filler",
+          desc: "Sculptural acrylic/stone resin tub with rough-in valve",
+          cost: 4200,
+          defaultChecked: false,
+          rooms: ["primary-bath", "kitchen-bath-bundle"]
+        }
+      ],
+
+      timelines: [
+        { id: "30-days", label: "Within 30 Days", sub: "Ready for measurements" },
+        { id: "1-3-months", label: "1 – 3 Months", sub: "Finalizing design & budget" },
+        { id: "3-6-months", label: "3 – 6+ Months", sub: "Early planning phase" }
+      ]
+    };
+    // END CLIENT_CONFIG
+
+    (function () {
+      "use strict";
+
+      const cfg = CLIENT_CONFIG;
+      const pageLoadedAt = Date.now();
+
+      const state = {
+        roomId: "kitchen",
+        sqFt: 200,
+        layoutId: "same-footprint",
+        gradeId: "midrange",
+        selectedAddons: new Set(cfg.addons.filter((a) => a.defaultChecked).map((a) => a.id)),
+        timelineId: "1-3-months",
+        photos: [],
+        lastPayload: null
+      };
+
+      const usd = new Intl.NumberFormat("en-US", {
+        style: "currency",
+        currency: "USD",
+        maximumFractionDigits: 0
+      });
+
+      function roundToStep(num, step) {
+        return Math.round(num / step) * step;
+      }
+
+      function monthlyPayment(principal, apr, months) {
+        const r = apr / 12;
+        if (!r || !months) return Math.round(principal / Math.max(months, 1));
+        return Math.round((principal * (r * Math.pow(1 + r, months))) / (Math.pow(1 + r, months) - 1));
+      }
+
+      function showToast(msg) {
+        const el = document.getElementById("toast");
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add("is-visible");
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => el.classList.remove("is-visible"), 2600);
+      }
+
+      function getRoom() {
+        return cfg.roomTypes.find((r) => r.id === state.roomId) || cfg.roomTypes[0];
+      }
+
+      function getLayout() {
+        return cfg.layouts.find((l) => l.id === state.layoutId) || cfg.layouts[0];
+      }
+
+      function getGrade() {
+        return cfg.grades.find((g) => g.id === state.gradeId) || cfg.grades[1];
+      }
+
+      function getTimeline() {
+        return cfg.timelines.find((t) => t.id === state.timelineId) || cfg.timelines[1];
+      }
+
+      function getVisibleAddons() {
+        return cfg.addons.filter((a) => a.rooms.includes(state.roomId));
+      }
+
+      function calculateEstimate() {
+        const room = getRoom();
+        const layout = getLayout();
+        const grade = getGrade();
+        const reg = cfg.pricing.regionalMultiplier || 1.0;
+
+        const baseScope = (room.baseFixed + state.sqFt * room.perSqFt) * grade.multiplier * reg;
+        const materialsPart = Math.round(baseScope * 0.56);
+        const laborPart = Math.round(baseScope * 0.44);
+        const layoutPart = Math.round(layout.flatCost * reg);
+
+        const activeAddons = getVisibleAddons().filter((a) => state.selectedAddons.has(a.id));
+        const addonsTotal = Math.round(activeAddons.reduce((sum, a) => sum + a.cost, 0) * reg);
+
+        const preDiscount = materialsPart + laborPart + layoutPart + addonsTotal;
+        const bundleCredit = room.isBundle ? Math.round(preDiscount * cfg.pricing.bundleDiscountRate) : 0;
+        const midTotal = preDiscount - bundleCredit;
+
+        const spread = cfg.pricing.spreadPercent || 0.10;
+        const low = roundToStep(midTotal * (1 - spread), 100);
+        const high = roundToStep(midTotal * (1 + spread), 100);
+
+        const moLow = monthlyPayment(low, cfg.pricing.financingApr, cfg.pricing.financingMonths);
+        const moHigh = monthlyPayment(high, cfg.pricing.financingApr, cfg.pricing.financingMonths);
+
+        return {
+          room,
+          layout,
+          grade,
+          materialsPart,
+          laborPart,
+          layoutPart,
+          activeAddons,
+          addonsTotal,
+          bundleCredit,
+          low,
+          high,
+          moLow,
+          moHigh
+        };
+      }
+
+      function renderRoomTypes() {
+        const grid = document.getElementById("room-type-grid");
+        grid.textContent = "";
+        cfg.roomTypes.forEach((r) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "choice-card";
+          btn.setAttribute("aria-pressed", String(state.roomId === r.id));
+
+          const top = document.createElement("div");
+          top.className = "choice-top";
+          const name = document.createElement("span");
+          name.className = "choice-name";
+          name.textContent = r.name;
+          top.appendChild(name);
+
+          if (r.tag) {
+            const tag = document.createElement("span");
+            tag.className = "choice-tag" + (r.tagClass ? " " + r.tagClass : "");
+            tag.textContent = r.tag;
+            top.appendChild(tag);
+          }
+
+          const desc = document.createElement("span");
+          desc.className = "choice-desc";
+          desc.textContent = r.desc;
+
+          const note = document.createElement("span");
+          note.className = "choice-price-note tabular";
+          note.textContent = `Est. build: ${r.weeks}`;
+
+          btn.appendChild(top);
+          btn.appendChild(desc);
+          btn.appendChild(note);
+
+          btn.addEventListener("click", () => {
+            if (state.roomId === r.id) return;
+            state.roomId = r.id;
+            state.sqFt = r.defaultSqFt;
+            renderAll();
+          });
+
+          grid.appendChild(btn);
+        });
+      }
+
+      function renderSliderAndPresets() {
+        const room = getRoom();
+        const slider = document.getElementById("sqft-slider");
+        slider.min = String(room.minSqFt);
+        slider.max = String(room.maxSqFt);
+        slider.value = String(state.sqFt);
+
+        document.getElementById("sqft-guidance").textContent = room.guidance;
+        document.getElementById("sqft-min-label").textContent = `${room.minSqFt} sq ft`;
+        document.getElementById("sqft-max-label").textContent = `${room.maxSqFt} sq ft`;
+
+        const readout = document.getElementById("sqft-readout");
+        readout.textContent = "";
+        readout.appendChild(document.createTextNode(String(state.sqFt)));
+        const unit = document.createElement("span");
+        unit.textContent = "sq ft";
+        readout.appendChild(unit);
+
+        const presetsEl = document.getElementById("sqft-presets");
+        presetsEl.textContent = "";
+        room.presets.forEach((p) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "preset-btn" + (state.sqFt === p.val ? " is-active" : "");
+          btn.textContent = p.label;
+          btn.addEventListener("click", () => {
+            state.sqFt = p.val;
+            renderSliderAndPresets();
+            updateSummary();
+          });
+          presetsEl.appendChild(btn);
+        });
+      }
+
+      function renderLayouts() {
+        const grid = document.getElementById("layout-grid");
+        grid.textContent = "";
+        cfg.layouts.forEach((l) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "choice-card";
+          btn.setAttribute("aria-pressed", String(state.layoutId === l.id));
+
+          const top = document.createElement("div");
+          top.className = "choice-top";
+          const name = document.createElement("span");
+          name.className = "choice-name";
+          name.textContent = l.name;
+          top.appendChild(name);
+
+          const desc = document.createElement("span");
+          desc.className = "choice-desc";
+          desc.textContent = l.desc;
+
+          const note = document.createElement("span");
+          note.className = "choice-price-note tabular";
+          note.textContent = l.priceNote;
+
+          btn.appendChild(top);
+          btn.appendChild(desc);
+          btn.appendChild(note);
+
+          btn.addEventListener("click", () => {
+            state.layoutId = l.id;
+            renderLayouts();
+            updateSummary();
+          });
+
+          grid.appendChild(btn);
+        });
+      }
+
+      function renderGrades() {
+        const grid = document.getElementById("grade-grid");
+        grid.textContent = "";
+        cfg.grades.forEach((g) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "choice-card";
+          btn.setAttribute("aria-pressed", String(state.gradeId === g.id));
+
+          const top = document.createElement("div");
+          top.className = "choice-top";
+          const name = document.createElement("span");
+          name.className = "choice-name";
+          name.textContent = g.name;
+          top.appendChild(name);
+
+          if (g.tag) {
+            const tag = document.createElement("span");
+            tag.className = "choice-tag";
+            tag.textContent = g.tag;
+            top.appendChild(tag);
+          }
+
+          const desc = document.createElement("span");
+          desc.className = "choice-desc";
+          desc.textContent = g.desc;
+
+          const note = document.createElement("span");
+          note.className = "choice-price-note tabular";
+          note.textContent = `${g.multiplier.toFixed(2)}× finish index`;
+
+          btn.appendChild(top);
+          btn.appendChild(desc);
+          btn.appendChild(note);
+
+          btn.addEventListener("click", () => {
+            state.gradeId = g.id;
+            renderGrades();
+            updateSummary();
+          });
+
+          grid.appendChild(btn);
+        });
+      }
+
+      function renderAddons() {
+        const grid = document.getElementById("addons-grid");
+        grid.textContent = "";
+        getVisibleAddons().forEach((a) => {
+          const checked = state.selectedAddons.has(a.id);
+          const label = document.createElement("label");
+          label.className = "addon-item" + (checked ? " is-checked" : "");
+
+          const cb = document.createElement("input");
+          cb.type = "checkbox";
+          cb.checked = checked;
+          cb.addEventListener("change", () => {
+            if (cb.checked) state.selectedAddons.add(a.id);
+            else state.selectedAddons.delete(a.id);
+            label.classList.toggle("is-checked", cb.checked);
+            updateSummary();
+          });
+
+          const body = document.createElement("div");
+          body.className = "addon-body";
+
+          const title = document.createElement("div");
+          title.className = "addon-title";
+          title.textContent = a.label;
+
+          const meta = document.createElement("div");
+          meta.className = "addon-meta tabular";
+          meta.textContent = `${a.desc} · +${usd.format(a.cost)}`;
+
+          body.appendChild(title);
+          body.appendChild(meta);
+          label.appendChild(cb);
+          label.appendChild(body);
+          grid.appendChild(label);
+        });
+      }
+
+      function renderTimelines() {
+        const grid = document.getElementById("timeline-grid");
+        grid.textContent = "";
+        cfg.timelines.forEach((t) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "timeline-btn";
+          btn.setAttribute("aria-pressed", String(state.timelineId === t.id));
+
+          const main = document.createElement("span");
+          main.className = "timeline-main";
+          main.textContent = t.label;
+
+          const sub = document.createElement("span");
+          sub.className = "timeline-sub";
+          sub.textContent = t.sub;
+
+          btn.appendChild(main);
+          btn.appendChild(sub);
+
+          btn.addEventListener("click", () => {
+            state.timelineId = t.id;
+            renderTimelines();
+          });
+
+          grid.appendChild(btn);
+        });
+      }
+
+      function updateSummary() {
+        const est = calculateEstimate();
+        const rangeStr = `${usd.format(est.low)} – ${usd.format(est.high)}`;
+        const moStr = `${usd.format(est.moLow)} – ${usd.format(est.moHigh)}/mo`;
+
+        document.getElementById("summary-range").textContent = rangeStr;
+        document.getElementById("summary-monthly").textContent = moStr;
+        document.getElementById("spec-sqft").textContent = `${state.sqFt} sq ft`;
+        document.getElementById("spec-duration").textContent = est.room.weeks;
+        document.getElementById("spec-grade").textContent = est.grade.shortName;
+
+        document.getElementById("mobile-bar-meta").textContent = `${est.room.name} · ${state.sqFt} sq ft · ${est.grade.shortName}`;
+        document.getElementById("mobile-bar-price").textContent = rangeStr;
+
+        const list = document.getElementById("breakdown-list");
+        list.textContent = "";
+
+        const rows = [
+          { label: `Materials, Cabinetry & Finishes (${est.grade.shortName})`, value: usd.format(est.materialsPart) },
+          { label: "Licensed Trade Labor (Demo, Plumbing, Elec, Tile)", value: usd.format(est.laborPart) }
+        ];
+
+        if (est.layoutPart > 0) {
+          rows.push({ label: `Layout Scope: ${est.layout.name}`, value: `+${usd.format(est.layoutPart)}` });
+        }
+
+        if (est.addonsTotal > 0) {
+          rows.push({
+            label: `Selected Upgrades (${est.activeAddons.length} item${est.activeAddons.length > 1 ? "s" : ""})`,
+            value: `+${usd.format(est.addonsTotal)}`
+          });
+        }
+
+        if (est.bundleCredit > 0) {
+          rows.push({
+            label: "Multi-Room Bundle Efficiency Credit (5%)",
+            value: `−${usd.format(est.bundleCredit)}`,
+            credit: true
+          });
+        }
+
+        rows.forEach((row) => {
+          const li = document.createElement("li");
+          li.className = "breakdown-row" + (row.credit ? " is-credit" : "");
+          const lbl = document.createElement("span");
+          lbl.textContent = row.label;
+          const val = document.createElement("strong");
+          val.className = "tabular";
+          val.textContent = row.value;
+          li.appendChild(lbl);
+          li.appendChild(val);
+          list.appendChild(li);
+        });
+      }
+
+      function renderAll() {
+        renderRoomTypes();
+        renderSliderAndPresets();
+        renderLayouts();
+        renderGrades();
+        renderAddons();
+        renderTimelines();
+        updateSummary();
+      }
+
+      // HTML5 <canvas> Client-Side Photo Compression
+      function compressPhotoFile(file) {
+        return new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onerror = () => reject(new Error("Could not read photo file."));
+          reader.onload = () => {
+            const img = new Image();
+            img.onerror = () => reject(new Error("Unsupported image format."));
+            img.onload = () => {
+              const maxEdge = cfg.backend.maxPhotoEdgePx || 1280;
+              let w = img.naturalWidth;
+              let h = img.naturalHeight;
+              if (w > maxEdge || h > maxEdge) {
+                if (w >= h) {
+                  h = Math.round((h * maxEdge) / w);
+                  w = maxEdge;
+                } else {
+                  w = Math.round((w * maxEdge) / h);
+                  h = maxEdge;
+                }
+              }
+              const canvas = document.createElement("canvas");
+              canvas.width = w;
+              canvas.height = h;
+              const ctx = canvas.getContext("2d");
+              ctx.drawImage(img, 0, 0, w, h);
+              const dataUrl = canvas.toDataURL("image/jpeg", cfg.backend.jpegQuality || 0.78);
+              const compressedBytes = Math.round(((dataUrl.length - "data:image/jpeg;base64,".length) * 3) / 4);
+              resolve({
+                name: file.name,
+                originalKB: Math.max(1, Math.round(file.size / 1024)),
+                compressedKB: Math.max(1, Math.round(compressedBytes / 1024)),
+                width: w,
+                height: h,
+                dataUrl
+              });
+            };
+            img.src = reader.result;
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      function renderPhotos() {
+        const thumbs = document.getElementById("photo-thumbs");
+        const status = document.getElementById("photo-status");
+        thumbs.textContent = "";
+
+        if (state.photos.length === 0) {
+          status.textContent = "No photos attached yet (optional).";
+          return;
+        }
+
+        const totalOrig = state.photos.reduce((s, p) => s + p.originalKB, 0);
+        const totalComp = state.photos.reduce((s, p) => s + p.compressedKB, 0);
+        const savedPct = totalOrig > 0 ? Math.max(0, Math.round((1 - totalComp / totalOrig) * 100)) : 0;
+        status.textContent = `${state.photos.length}/${cfg.backend.maxPhotos} photos ready · Compressed ${totalOrig} KB → ${totalComp} KB (${savedPct}% smaller)`;
+
+        state.photos.forEach((p, idx) => {
+          const card = document.createElement("div");
+          card.className = "photo-thumb-card";
+
+          const img = document.createElement("img");
+          img.src = p.dataUrl;
+          img.alt = `Uploaded room photo ${idx + 1}`;
+
+          const meta = document.createElement("div");
+          meta.className = "photo-thumb-meta tabular";
+
+          const sz = document.createElement("span");
+          sz.textContent = `${p.originalKB}KB → ${p.compressedKB}KB`;
+
+          const rm = document.createElement("button");
+          rm.type = "button";
+          rm.className = "photo-remove-btn";
+          rm.textContent = "Remove";
+          rm.addEventListener("click", () => {
+            state.photos.splice(idx, 1);
+            renderPhotos();
+          });
+
+          meta.appendChild(sz);
+          meta.appendChild(rm);
+          card.appendChild(img);
+          card.appendChild(meta);
+          thumbs.appendChild(card);
+        });
+      }
+
+      function getAttribution() {
+        const params = new URLSearchParams(window.location.search);
+        return {
+          utm_source: params.get("utm_source") || "",
+          utm_medium: params.get("utm_medium") || "",
+          utm_campaign: params.get("utm_campaign") || "",
+          gclid: params.get("gclid") || "",
+          fbclid: params.get("fbclid") || ""
+        };
+      }
+
+      function init() {
+        // Hydrate media from embedded WebP JSON
+        try {
+          const mediaNode = document.getElementById("qc-kitchen-media");
+          const media = JSON.parse(mediaNode ? mediaNode.textContent : "{}");
+          if (media.hero) {
+            document.getElementById("hero-kitchen-img").src = media.hero;
+          }
+        } catch (e) {
+          // Graceful fallback if JSON missing
+        }
+
+        // Hydrate brand identity from CLIENT_CONFIG
+        document.getElementById("client-company-name").textContent = cfg.company.name;
+        document.getElementById("client-service-area").textContent = cfg.company.serviceArea;
+        document.getElementById("client-rating").querySelector("span:last-child").textContent = cfg.company.ratingText;
+        document.getElementById("hero-kicker").textContent = cfg.company.kicker;
+        document.getElementById("hero-heading").textContent = cfg.company.headline;
+        document.getElementById("hero-desc").textContent = cfg.company.subheadline;
+        document.getElementById("ribbon-hub-link").href = cfg.studio.hubUrl;
+        document.getElementById("banner-hub-btn").href = cfg.studio.hubUrl;
+        document.getElementById("banner-book-btn").href = cfg.studio.bookingUrl;
+        document.getElementById("footer-credit").textContent =
+          `Interactive Demo #4 by ${cfg.studio.founderSignature} · $0/mo Serverless Architecture · © ${new Date().getFullYear()}`;
+
+        if (!cfg.studio.showStudioRibbon) document.getElementById("studio-ribbon").style.display = "none";
+        if (!cfg.studio.showStudioBanner) document.getElementById("studio-cta").style.display = "none";
+
+        const isLive = Boolean(cfg.backend.endpointUrl && cfg.backend.endpointUrl.trim());
+        if (isLive) {
+          document.getElementById("backend-mode-badge").textContent = "Live Serverless Routing ($0/mo)";
+          document.getElementById("form-mode-note").textContent =
+            "Encrypted submission directly to our remodeling desk. Zero third-party lead resellers.";
+        }
+
+        // Slider listener
+        const slider = document.getElementById("sqft-slider");
+        slider.addEventListener("input", () => {
+          state.sqFt = Number(slider.value);
+          renderSliderAndPresets();
+          updateSummary();
+        });
+
+        // Copy Breakdown button
+        document.getElementById("copy-estimate-btn").addEventListener("click", async () => {
+          const est = calculateEstimate();
+          const lines = [
+            `${cfg.company.name} — Instant Remodel Estimate`,
+            `Project: ${est.room.name} (${state.sqFt} sq ft)`,
+            `Layout Scope: ${est.layout.name}`,
+            `Finish Tier: ${est.grade.name}`,
+            `Estimated Range: ${usd.format(est.low)} – ${usd.format(est.high)}`,
+            `Est. Financing (120 mo @ 8.99%): ${usd.format(est.moLow)} – ${usd.format(est.moHigh)}/mo`,
+            `Est. Build Schedule: ${est.room.weeks}`,
+            `Upgrades: ${est.activeAddons.length ? est.activeAddons.map((a) => a.label).join(", ") : "None"}`
+          ].join("\n");
+
+          try {
+            await navigator.clipboard.writeText(lines);
+            showToast("Estimate breakdown copied to clipboard.");
+          } catch (e) {
+            showToast("Copy unavailable in this browser — use Print / PDF.");
+          }
+        });
+
+        // Print / PDF button
+        document.getElementById("print-estimate-btn").addEventListener("click", () => {
+          window.print();
+        });
+
+        // Photo upload listener
+        document.getElementById("photo-input").addEventListener("change", async (e) => {
+          const files = Array.from(e.target.files || []);
+          e.target.value = "";
+          if (!files.length) return;
+
+          const remaining = cfg.backend.maxPhotos - state.photos.length;
+          if (remaining <= 0) {
+            showToast(`Maximum ${cfg.backend.maxPhotos} photos allowed.`);
+            return;
+          }
+
+          const batch = files.slice(0, remaining);
+          for (const f of batch) {
+            if (!f.type.startsWith("image/")) continue;
+            try {
+              const compressed = await compressPhotoFile(f);
+              state.photos.push(compressed);
+            } catch (err) {
+              showToast("Could not process one of the selected images.");
+            }
+          }
+          renderPhotos();
+        });
+
+        // Lead Form Submission
+        const form = document.getElementById("remodel-lead-form");
+        const errBox = document.getElementById("form-error");
+        const resultCard = document.getElementById("result-card");
+        const payloadPre = document.getElementById("payload-pre");
+
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          errBox.classList.remove("is-visible");
+
+          // Honeypot & dwell check
+          const hp = document.getElementById("lead-company-site").value.trim();
+          if (hp) return;
+          if (Date.now() - pageLoadedAt < 1200) {
+            errBox.textContent = "Please wait a moment before submitting your estimate request.";
+            errBox.classList.add("is-visible");
+            return;
+          }
+
+          const name = document.getElementById("lead-name").value.trim();
+          const phone = document.getElementById("lead-phone").value.trim();
+          const email = document.getElementById("lead-email").value.trim();
+          const zip = document.getElementById("lead-zip").value.trim();
+          const notes = document.getElementById("lead-notes").value.trim();
+
+          if (!name || !phone || !email || !zip) {
+            errBox.textContent = "Please complete your name, phone, email, and property ZIP code.";
+            errBox.classList.add("is-visible");
+            return;
+          }
+
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            errBox.textContent = "Please enter a valid email address.";
+            errBox.classList.add("is-visible");
+            return;
+          }
+
+          const est = calculateEstimate();
+          const ticketId = `QC-KB-${Math.floor(1000 + Math.random() * 9000)}`;
+          const payload = {
+            ticketId,
+            submittedAtUtc: new Date().toISOString(),
+            mode: isLive ? "live" : "demo",
+            lead: { name, phone, email, zip, notes },
+            estimate: {
+              roomType: est.room.name,
+              sqFt: state.sqFt,
+              layoutScope: est.layout.name,
+              finishGrade: est.grade.name,
+              timeline: getTimeline().label,
+              rangeLowUsd: est.low,
+              rangeHighUsd: est.high,
+              estMonthlyRange: `${usd.format(est.moLow)} – ${usd.format(est.moHigh)}/mo`,
+              estBuildSchedule: est.room.weeks,
+              bundleCreditUsd: est.bundleCredit,
+              selectedUpgrades: est.activeAddons.map((a) => a.label)
+            },
+            photos: state.photos.map((p) => ({
+              name: p.name,
+              dimensions: `${p.width}x${p.height}`,
+              originalKB: p.originalKB,
+              compressedKB: p.compressedKB
+            })),
+            attribution: getAttribution()
+          };
+
+          if (isLive) {
+            try {
+              const btn = document.getElementById("submit-lead-btn");
+              btn.disabled = true;
+              await fetch(cfg.backend.endpointUrl, {
+                method: "POST",
+                mode: "no-cors",
+                headers: { "Content-Type": "text/plain;charset=utf-8" },
+                body: JSON.stringify({ ...payload, photoDataUrls: state.photos.map((p) => p.dataUrl) })
+              });
+              btn.disabled = false;
+            } catch (err) {
+              document.getElementById("submit-lead-btn").disabled = false;
+              errBox.textContent = "Network error sending request — please try again.";
+              errBox.classList.add("is-visible");
+              return;
+            }
+          }
+
+          state.lastPayload = payload;
+          document.getElementById("result-title").textContent = `Proposal Ticket ${ticketId} Ready`;
+          document.getElementById("result-desc").textContent =
+            `${name}, your ${est.room.name} (${state.sqFt} sq ft · ${est.grade.shortName}) range of ${usd.format(est.low)} – ${usd.format(est.high)} with ${state.photos.length} compressed photo(s) is packaged and ready for Google Sheets CRM + Drive + Gmail routing.`;
+          payloadPre.textContent = JSON.stringify(payload, null, 2);
+          payloadPre.classList.remove("is-open");
+          resultCard.classList.add("is-visible");
+          resultCard.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          showToast(`Demo ticket ${ticketId} created!`);
+        });
+
+        document.getElementById("toggle-payload-btn").addEventListener("click", () => {
+          payloadPre.classList.toggle("is-open");
+        });
+
+        document.getElementById("reset-form-btn").addEventListener("click", () => {
+          form.reset();
+          state.photos = [];
+          renderPhotos();
+          resultCard.classList.remove("is-visible");
+          payloadPre.classList.remove("is-open");
+          document.getElementById("remodel-calculator").scrollIntoView({ behavior: "smooth" });
+        });
+
+        renderAll();
+        renderPhotos();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>

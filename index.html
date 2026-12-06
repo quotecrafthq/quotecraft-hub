@@ -1761,7 +1761,9 @@
               <span>
                 <a href="./demos/roof-calculator/" id="previewRoofCalcLink">Roof Pitch Calculator</a>
                 &nbsp;·&nbsp;
-                <a href="./demos/roofing-landing/" id="previewLandingDemoLink">Storm &amp; Kitchen Landing Page</a>
+                <a href="./demos/roofing-landing/" id="previewLandingDemoLink">Storm &amp; Kitchen Page</a>
+                &nbsp;·&nbsp;
+                <a href="./demos/kitchen-remodel/" id="previewKitchenDemoLink">Kitchen &amp; Bath Estimator</a>
               </span>
             </div>
           </div>
@@ -2215,6 +2217,7 @@
                 <a href="./demos/summit-ridge/" class="btn btn-primary btn-sm" id="contactTryDemoBtn">Flagship 4-Step Demo →</a>
                 <a href="./demos/roof-calculator/" class="btn btn-outline btn-sm" id="contactRoofCalcBtn">Roof Pitch Calculator</a>
                 <a href="./demos/roofing-landing/" class="btn btn-outline btn-sm" id="contactLandingDemoBtn">Storm &amp; Kitchen Page</a>
+                <a href="./demos/kitchen-remodel/" class="btn btn-outline btn-sm" id="contactKitchenDemoBtn">Kitchen &amp; Bath Estimator</a>
               </div>
             </div>
           </div>
@@ -2299,6 +2302,7 @@
           <a href="./demos/summit-ridge/" id="footerDemoLink">Flagship Demo</a>
           <a href="./demos/roof-calculator/" id="footerRoofCalcLink">Roof Calculator</a>
           <a href="./demos/roofing-landing/" id="footerLandingDemoLink">Storm &amp; Kitchen Demo</a>
+          <a href="./demos/kitchen-remodel/" id="footerKitchenDemoLink">Kitchen &amp; Bath Estimator</a>
           <a href="#how-it-works">How It Works</a>
           <a href="#pricing">Pricing</a>
           <a href="#agencies">Agency White-Label</a>
@@ -2336,6 +2340,8 @@
         roofCalcUrl: "./demos/roof-calculator/",
         // Live Demo #3 (Conversion Page): Kitchen & Storm-Damage Conversion Landing Page
         landingDemoUrl: "./demos/roofing-landing/",
+        // Live Demo #4 (Remodeling Estimator): Kitchen & Bathroom Remodel Instant Quote Calculator
+        kitchenDemoUrl: "./demos/kitchen-remodel/",
         // Official Cal.com 15-minute Google Meet booking link
         bookingUrl: "https://cal.com/quotecrafthq/15min",
         // Official studio business Gmail
@@ -2394,6 +2400,7 @@
         const demoHref = safeUrl(cfg.links.demoUrl, "./demos/summit-ridge/");
         const roofCalcHref = safeUrl(cfg.links.roofCalcUrl, "./demos/roof-calculator/");
         const landingDemoHref = safeUrl(cfg.links.landingDemoUrl, "./demos/roofing-landing/");
+        const kitchenDemoHref = safeUrl(cfg.links.kitchenDemoUrl, "./demos/kitchen-remodel/");
         const bookHref = safeUrl(cfg.links.bookingUrl, "#contact");
         const email = (cfg.links.email || "quotecrafthq@gmail.com").trim();
         const mailtoHref = "mailto:" + email + "?subject=" + encodeURIComponent("QuoteCraft Studio — Instant Quote Calculator Inquiry");
@@ -2444,6 +2451,12 @@
         ["previewLandingDemoLink", "contactLandingDemoBtn", "footerLandingDemoLink"].forEach(function (id) {
           const el = document.getElementById(id);
           if (el) el.setAttribute("href", landingDemoHref);
+        });
+
+        // Kitchen & Bath Remodel Estimator Demo Links
+        ["previewKitchenDemoLink", "contactKitchenDemoBtn", "footerKitchenDemoLink"].forEach(function (id) {
+          const el = document.getElementById(id);
+          if (el) el.setAttribute("href", kitchenDemoHref);
         });
 
         // Booking Links (Cal.com / Calendly)

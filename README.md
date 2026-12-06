@@ -14,8 +14,10 @@ quotecraft-hub/
 │   │   └── index.html                # Live Demo #1 (Flagship): 4-Step Roofing & Remodeling Page + <canvas> Photo Upload + JSON Inspector
 │   ├── roof-calculator/
 │   │   └── index.html                # Live Demo #2 (Technical): Standalone US Roof Pitch, Squares & Waste Factor Estimator
-│   └── roofing-landing/
-│       └── index.html                # Live Demo #3 (Conversion Page): Kitchen & Storm-Damage Conversion Landing Page
+│   ├── roofing-landing/
+│   │   └── index.html                # Live Demo #3 (Conversion Page): Kitchen & Storm-Damage Conversion Landing Page
+│   └── kitchen-remodel/
+│       └── index.html                # Live Demo #4 (Remodeling Estimator): Kitchen & Bathroom Remodel Instant Quote Calculator + <canvas> Photo Upload
 ├── _headers                          # Cloudflare Pages security & caching headers
 ├── robots.txt                        # Public indexing rules
 └── .gitignore                        # Public repository hygiene & guardrails

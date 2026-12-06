@@ -8,9 +8,9 @@
 | Field | Value |
 | --- | --- |
 | **Project Name** | `quotecraft-hub` (QuoteCraft Studio — Contact Hub & Live Interactive Demos) |
-| **Last Updated (UTC)** | `2026-12-06T08:17:00Z` |
+| **Last Updated (UTC)** | `2026-12-06T08:43:00Z` |
 | **Active Branch** | `main` |
-| **Latest Verified Base Commit** | `478cffb` (`chore(handoff): update progress, context index, and backup`) |
+| **Latest Verified Base Commit** | `ea71198` (`feat(polish): align demo numbering, SEO/JSON-LD, a11y skip-links & mobile touch targets`) |
 | **GitHub Remote** | `https://github.com/quotecrafthq/quotecraft-hub` (Public) |
 | **Google Drive Context Folder** | `Antigravity-Context/quotecraft-hub/` (`https://drive.google.com/drive/folders/1pcWrHKnT3PgupuXmP7diiIJcmufpnK1Y`) |
 
@@ -22,7 +22,7 @@
 
 Repository `quotecraft-hub` berfungsi sebagai:
 1. **QuoteCraft Studio Hub (`index.html`)** — Halaman profil studio, paket layanan USD, tarif agency, serta form Quick Project Brief & tautan kontak/booking resmi.
-2. **Etalase Live Interactive Demos (`demos/*`)** — Tiga demo statis self-contained (zero build step) yang dapat langsung dibuka prospek di Cloudflare Pages.
+2. **Etalase Live Interactive Demos (`demos/*`)** — Empat demo statis self-contained (zero build step) yang dapat langsung dibuka prospek di Cloudflare Pages.
 3. **Hybrid Backup & Handoff Anchor** — Menyimpan konteks teknis yang aman untuk publik (`HANDOFF.md`, `docs/CONTEXT_INDEX.md`, `docs/context/`, `docs/plans/`, `.agent/rules/project-context.md`) sementara dokumen PDF/Office berat disimpan di Google Drive `Antigravity-Context/quotecraft-hub/`.
 
 ---
@@ -30,7 +30,7 @@ Repository `quotecraft-hub` berfungsi sebagai:
 ## 2. Status Terakhir & Fitur yang Sudah Selesai
 
 - **Contact Hub Utama (`index.html`, ~225 KB):**
-  - Blok konfigurasi tunggal `STUDIO_CONFIG` (brand, founder, tautan 3 live demo, Cal.com `https://cal.com/quotecrafthq/15min`, email `quotecrafthq@gmail.com`, Fiverr, Instagram, GitHub, serta slot opsional `inquiryEndpointUrl` untuk Google Apps Script Web App `/exec`).
+  - Blok konfigurasi tunggal `STUDIO_CONFIG` (brand, founder, tautan 4 live demo, Cal.com `https://cal.com/quotecrafthq/15min`, email `quotecrafthq@gmail.com`, Fiverr, Instagram, GitHub, serta slot opsional `inquiryEndpointUrl` untuk Google Apps Script Web App `/exec`).
   - Foto arsitektur WebP di-inline langsung (tanpa dependensi gambar eksternal) dengan hint LCP `decoding="async"` & `fetchpriority="high"`.
   - Form Quick Project Brief mendukung mode zero-backend (`mailto:` + 1-click copy to clipboard) dan siap dihubungkan ke Google Apps Script endpoint.
 - **Live Demo #1 — Flagship (`demos/summit-ridge/index.html`, ~256 KB):**
@@ -39,9 +39,11 @@ Repository `quotecraft-hub` berfungsi sebagai:
   - Kalkulator estimasi penggantian atap AS mandiri (pitch, squares, waste factor), ribbon & footer tersinkron sebagai `Live Demo #2`, turnaround diselaraskan ke `3–7 days`.
 - **Live Demo #3 — Conversion Page (`demos/roofing-landing/index.html`, ~69 KB):**
   - Halaman konversi Kitchen & Storm-Damage ("Apex Shield Roofing & Remodeling") dengan `CLIENT_CONFIG`, ribbon & footer tersinkron sebagai `Live Demo #3`, turnaround diselaraskan ke `3–7 days`.
-- **Audit & Polish Lintas 4 Halaman (Terverifikasi Playwright Desktop `1440×900` & Mobile `390×844`):**
-  - SEO & Social lengkap di seluruh 4 halaman: `robots`, `og:site_name`, `twitter:card/title/description`, dan `JSON-LD` (`ProfessionalService` di Hub, `WebApplication` di 3 demo).
-  - Aksesibilitas & Mobile UX: skip-to-content link di seluruh 4 halaman, focus-visible ring pada kontrol interaktif, seluruh tombol/tab/step-pill memenuhi tinggi sentuh `>= 36–40px`, `0` horizontal overflow, `0` broken images, `0` runtime JS errors.
+- **Live Demo #4 — Kitchen & Bath Remodel Estimator (`demos/kitchen-remodel/index.html`, ~135 KB):**
+  - Kalkulator estimasi remodel dapur & kamar mandi AS ("Oakline Design & Build") dengan 4 ruang (Full Kitchen, Primary Bath, Guest Bath, dan Kitchen + Primary Bath Bundle dengan kredit efisiensi 5% otomatis), slider `sq ft` + preset, 3 kompleksitas layout/struktural, Good/Better/Best finish tier, add-on trade dinamis per ruang, kompresi foto `<canvas>` client-side, dan JSON Payload Inspector.
+- **Audit & Polish Lintas 5 Halaman (Terverifikasi Playwright Desktop `1440×900` & Mobile `390×844`):**
+  - SEO & Social lengkap di seluruh halaman: `robots`, `og:site_name`, `twitter:card/title/description`, dan `JSON-LD` (`ProfessionalService` di Hub, `WebApplication` di 4 demo).
+  - Aksesibilitas & Mobile UX: skip-to-content link, focus-visible ring, seluruh tombol/tab/kontrol memenuhi tinggi sentuh `>= 36–40px`, `0` horizontal overflow, `0` broken images, `0` runtime JS errors.
 - **Deployment & Security Hygiene:**
   - `_headers` (Cloudflare Pages security headers: `nosniff`, `SAMEORIGIN`, `Referrer-Policy`, `Permissions-Policy`, `Cache-Control`).
   - `robots.txt` (indexing publik aktif).
@@ -99,6 +101,7 @@ Halaman yang diverifikasi:
 - Live Demo #1 (Flagship): `http://localhost:8080/demos/summit-ridge/`
 - Live Demo #2 (Roof Calculator): `http://localhost:8080/demos/roof-calculator/`
 - Live Demo #3 (Conversion Landing): `http://localhost:8080/demos/roofing-landing/`
+- Live Demo #4 (Kitchen & Bath Remodel): `http://localhost:8080/demos/kitchen-remodel/`
 
 Pemeriksaan hygiene & status Git sebelum commit:
 
@@ -116,6 +119,7 @@ git diff --stat
 - `demos/summit-ridge/index.html` — Live Demo #1 Flagship (`CLIENT_CONFIG`).
 - `demos/roof-calculator/index.html` — Live Demo #2 Roof Estimator.
 - `demos/roofing-landing/index.html` — Live Demo #3 Conversion Landing (`CLIENT_CONFIG`).
+- `demos/kitchen-remodel/index.html` — Live Demo #4 Kitchen & Bath Remodel Estimator (`CLIENT_CONFIG`).
 - `_headers` & `robots.txt` — Konfigurasi header keamanan & indexing Cloudflare Pages.
 - `docs/CONTEXT_INDEX.md` — Indeks folder Google Drive & dokumen PDF/Office referensi.
 - `docs/context/` — Ringkasan teks/Markdown ringan dari dokumen referensi.
