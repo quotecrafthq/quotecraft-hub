@@ -8,9 +8,9 @@
 | Field | Value |
 | --- | --- |
 | **Project Name** | `quotecraft-hub` (QuoteCraft Studio — Contact Hub & Live Interactive Demos) |
-| **Last Updated (UTC)** | `2026-12-06T08:43:00Z` |
+| **Last Updated (UTC)** | `2026-12-06T09:04:00Z` |
 | **Active Branch** | `main` |
-| **Latest Verified Base Commit** | `ea71198` (`feat(polish): align demo numbering, SEO/JSON-LD, a11y skip-links & mobile touch targets`) |
+| **Latest Verified Base Commit** | `3252858` (`feat(demo): launch Live Demo #4 (Kitchen & Bathroom Remodel Instant Quote Calculator) and wire into Hub`) |
 | **GitHub Remote** | `https://github.com/quotecrafthq/quotecraft-hub` (Public) |
 | **Google Drive Context Folder** | `Antigravity-Context/quotecraft-hub/` (`https://drive.google.com/drive/folders/1pcWrHKnT3PgupuXmP7diiIJcmufpnK1Y`) |
 
@@ -23,7 +23,7 @@
 Repository `quotecraft-hub` berfungsi sebagai:
 1. **QuoteCraft Studio Hub (`index.html`)** — Halaman profil studio, paket layanan USD, tarif agency, serta form Quick Project Brief & tautan kontak/booking resmi.
 2. **Etalase Live Interactive Demos (`demos/*`)** — Empat demo statis self-contained (zero build step) yang dapat langsung dibuka prospek di Cloudflare Pages.
-3. **Hybrid Backup & Handoff Anchor** — Menyimpan konteks teknis yang aman untuk publik (`HANDOFF.md`, `docs/CONTEXT_INDEX.md`, `docs/context/`, `docs/plans/`, `.agent/rules/project-context.md`) sementara dokumen PDF/Office berat disimpan di Google Drive `Antigravity-Context/quotecraft-hub/`.
+3. **Hybrid Backup & Handoff Anchor** — Menyimpan konteks teknis yang aman untuk publik (`HANDOFF.md`, `docs/CONTEXT_INDEX.md`, `docs/context/`, `docs/plans/`, `.agent/rules/project-context.md`) sementara dokumen PDF/Office berat dan kode `backend/` privat disimpan di Google Drive `Antigravity-Context/quotecraft-hub/`.
 
 ---
 
@@ -32,7 +32,7 @@ Repository `quotecraft-hub` berfungsi sebagai:
 - **Contact Hub Utama (`index.html`, ~225 KB):**
   - Blok konfigurasi tunggal `STUDIO_CONFIG` (brand, founder, tautan 4 live demo, Cal.com `https://cal.com/quotecrafthq/15min`, email `quotecrafthq@gmail.com`, Fiverr, Instagram, GitHub, serta slot opsional `inquiryEndpointUrl` untuk Google Apps Script Web App `/exec`).
   - Foto arsitektur WebP di-inline langsung (tanpa dependensi gambar eksternal) dengan hint LCP `decoding="async"` & `fetchpriority="high"`.
-  - Form Quick Project Brief mendukung mode zero-backend (`mailto:` + 1-click copy to clipboard) dan siap dihubungkan ke Google Apps Script endpoint.
+  - Form Quick Project Brief mendukung mode zero-backend (`mailto:` + 1-click copy to clipboard) dan siap dihubungkan ke Google Apps Script endpoint (`backend/StudioHubCRM.gs`).
 - **Live Demo #1 — Flagship (`demos/summit-ridge/index.html`, ~256 KB):**
   - Halaman 4-Step Roofing & Remodeling ("Summit Ridge Roofing & Remodeling") dengan single-block rebranding `CLIENT_CONFIG`, kompresi foto `<canvas>` client-side, Demo Mode ribbon (`Live Demo #1 · Interactive Preview`), static SSR/SEO fallback `<h1>` (tanpa empty H1 flash), dan JSON Inspector.
 - **Live Demo #2 — Technical Estimator (`demos/roof-calculator/index.html`, ~86 KB):**
@@ -41,6 +41,10 @@ Repository `quotecraft-hub` berfungsi sebagai:
   - Halaman konversi Kitchen & Storm-Damage ("Apex Shield Roofing & Remodeling") dengan `CLIENT_CONFIG`, ribbon & footer tersinkron sebagai `Live Demo #3`, turnaround diselaraskan ke `3–7 days`.
 - **Live Demo #4 — Kitchen & Bath Remodel Estimator (`demos/kitchen-remodel/index.html`, ~135 KB):**
   - Kalkulator estimasi remodel dapur & kamar mandi AS ("Oakline Design & Build") dengan 4 ruang (Full Kitchen, Primary Bath, Guest Bath, dan Kitchen + Primary Bath Bundle dengan kredit efisiensi 5% otomatis), slider `sq ft` + preset, 3 kompleksitas layout/struktural, Good/Better/Best finish tier, add-on trade dinamis per ruang, kompresi foto `<canvas>` client-side, dan JSON Payload Inspector.
+- **Backend `$0/mo` Google Apps Script (`backend/` — Gitignored & Dicadangkan di Google Drive Privat):**
+  - `ClientLeadPipeline.gs` (universal untuk 4 template klien: auto-normalisasi payload, Google Sheets CRM + proteksi formula injection, folder foto Google Drive per lead, Gmail Tap-to-Call alert, honeypot/dwell/Turnstile).
+  - `StudioHubCRM.gs` (CRM Quick Project Brief untuk `index.html`).
+  - `appsscript.json`, `test_backend.mjs` (terverifikasi lulus semua 5 skema payload + uji keamanan), dan `DEPLOY_GUIDE.md` — seluruhnya dicadangkan di `Antigravity-Context/quotecraft-hub/backend/`.
 - **Audit & Polish Lintas 5 Halaman (Terverifikasi Playwright Desktop `1440×900` & Mobile `390×844`):**
   - SEO & Social lengkap di seluruh halaman: `robots`, `og:site_name`, `twitter:card/title/description`, dan `JSON-LD` (`ProfessionalService` di Hub, `WebApplication` di 4 demo).
   - Aksesibilitas & Mobile UX: skip-to-content link, focus-visible ring, seluruh tombol/tab/kontrol memenuhi tinggi sentuh `>= 36–40px`, `0` horizontal overflow, `0` broken images, `0` runtime JS errors.
